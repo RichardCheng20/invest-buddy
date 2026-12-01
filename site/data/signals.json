@@ -1,18 +1,18 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "regime": "RED",
   "rows": [
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "AAPL",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": 360.829987,
-      "atr14": 8.228926,
+      "atr14": 8.164718,
       "rs_rank": 73,
-      "rvol": 0.51768,
+      "rvol": 1.43446,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -20,12 +20,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 352.404054,
-        "ema21": 349.63311,
-        "sma50": 343.274098,
-        "sma200": 304.377791,
+        "ema10": 352.694226,
+        "ema21": 350.0301,
+        "sma50": 343.636602,
+        "sma200": 304.842464,
         "avwap_earn": null,
-        "chandelier": 336.763906
+        "chandelier": 336.85827
       },
       "flags": [
         "sector_lag"
@@ -38,7 +38,7 @@
         "action": "hold",
         "action_label": "持有",
         "block": "",
-        "line": "AAPL：没有新的离场条件。收盘 358.54，吊灯移动止损 336.76",
+        "line": "AAPL：没有新的离场条件。收盘 354.00，吊灯移动止损 336.86",
         "code": null,
         "name": "",
         "c_tag": null,
@@ -51,7 +51,7 @@
         ],
         "confirmation": [],
         "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 336.76 会变成卖出。",
+        "invalidate": "收盘跌破吊灯移动止损 336.86 会变成卖出。",
         "pending": [
           {
             "label": "突破失败",
@@ -62,16 +62,16 @@
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "MSFT",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": 558.071971,
-      "atr14": 16.487036,
-      "rs_rank": 27,
-      "rvol": 0.495468,
+      "atr14": 16.031532,
+      "rs_rank": 22,
+      "rvol": 1.596083,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -79,18 +79,19 @@
         "2R": null
       },
       "levels": {
-        "ema10": 500.400058,
-        "ema21": 509.483169,
-        "sma50": 518.565593,
-        "sma200": 443.688163,
+        "ema10": 498.00005,
+        "ema21": 507.457427,
+        "sma50": 518.453034,
+        "sma200": 444.131479,
         "avwap_earn": null,
-        "chandelier": 511.459168
+        "chandelier": 512.199298
       },
       "flags": [
         "sector_lag"
       ],
       "exits": [
-        "X3"
+        "X3",
+        "X4"
       ],
       "add": null,
       "rejected_by": [],
@@ -99,15 +100,20 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "MSFT：收盘 492.85 跌破吊灯移动止损 511.46",
+        "line": "MSFT：收盘 487.20 跌破吊灯移动止损 512.20；放量跌破 50 日均线或财报锚定均价，规则是减半",
         "code": "X3",
-        "name": "跌破吊灯移动止损",
-        "c_tag": "X3",
+        "name": "跌破吊灯移动止损、跌破均线减仓",
+        "c_tag": "X3+X4",
         "checks": [
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 492.85 跌破吊灯移动止损 511.46"
+            "text": "收盘 487.20 跌破吊灯移动止损 512.20"
+          },
+          {
+            "label": "跌破均线减仓",
+            "pass": true,
+            "text": "收盘 487.20 相对 50 日均线 518.45，量比 1.60"
           },
           {
             "label": "突破失败",
@@ -125,14 +131,14 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 511.46 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 512.20 后，这条就不再成立。收盘回到 50 日均线 518.45 之上且不再放量，减半条件取消。",
         "pending": [
           "X2"
         ]
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "NVDA",
       "regime": "RED",
       "signals": [
@@ -141,9 +147,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 12.897388,
+      "atr14": 12.44686,
       "rs_rank": 1,
-      "rvol": 0.907657,
+      "rvol": 1.363023,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -151,12 +157,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 155.41847,
-        "ema21": 168.967597,
-        "sma50": 202.277402,
-        "sma200": 202.425047,
-        "avwap_earn": 150.994961,
-        "chandelier": 186.291677
+        "ema10": 154.896931,
+        "ema21": 167.475088,
+        "sma50": 200.883002,
+        "sma200": 202.255279,
+        "avwap_earn": null,
+        "chandelier": 182.264779
       },
       "flags": [
         "hi_vol",
@@ -165,8 +171,7 @@
         "death_cross_bg"
       ],
       "exits": [
-        "X3",
-        "X4"
+        "X3"
       ],
       "add": {
         "id": "A1",
@@ -180,20 +185,15 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "NVDA：收盘 150.49 跌破21 日均线 168.97；放量跌破 50 日均线或财报锚定均价，规则是减半",
+        "line": "NVDA：收盘 152.55 跌破21 日均线 167.48",
         "code": "X3",
-        "name": "跌破吊灯移动止损、跌破均线减仓",
-        "c_tag": "X3+X4",
+        "name": "跌破吊灯移动止损",
+        "c_tag": "X3",
         "checks": [
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 150.49 跌破21 日均线 168.97"
-          },
-          {
-            "label": "跌破均线减仓",
-            "pass": true,
-            "text": "收盘 150.49 相对 50 日均线 202.28，量比 0.91，并低于财报锚定均价 150.99"
+            "text": "收盘 152.55 跌破21 日均线 167.48"
           },
           {
             "label": "突破失败",
@@ -211,14 +211,14 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 186.29 后，这条就不再成立。收盘回到 50 日均线 202.28 之上且不再放量，减半条件取消。",
+        "invalidate": "收盘重新站上吊灯移动止损 182.26 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "AMZN",
       "regime": "RED",
       "signals": [
@@ -227,9 +227,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 10.475085,
-      "rs_rank": 47,
-      "rvol": 0.619166,
+      "atr14": 10.231866,
+      "rs_rank": 58,
+      "rvol": 1.039243,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -237,12 +237,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 254.680017,
-        "ema21": 256.17337,
-        "sma50": 255.1744,
-        "sma200": 246.0313,
+        "ema10": 255.418194,
+        "ema21": 256.406699,
+        "sma50": 255.275,
+        "sma200": 246.327,
         "avwap_earn": null,
-        "chandelier": 246.487096
+        "chandelier": 246.834499
       },
       "flags": [
         "flat_market",
@@ -262,7 +262,7 @@
         "action": "hold",
         "action_label": "持有",
         "block": "",
-        "line": "AMZN：没有新的离场条件。收盘 254.12，吊灯移动止损 246.49",
+        "line": "AMZN：没有新的离场条件。收盘 258.74，吊灯移动止损 246.83",
         "code": null,
         "name": "",
         "c_tag": null,
@@ -275,7 +275,7 @@
         ],
         "confirmation": [],
         "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 246.49 会变成卖出。",
+        "invalidate": "收盘跌破吊灯移动止损 246.83 会变成卖出。",
         "pending": [
           {
             "label": "突破失败",
@@ -286,7 +286,7 @@
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "GOOGL",
       "regime": "RED",
       "signals": [
@@ -295,9 +295,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 11.685792,
-      "rs_rank": 6,
-      "rvol": 0.661209,
+      "atr14": 12.35395,
+      "rs_rank": 11,
+      "rvol": 2.028986,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -305,19 +305,19 @@
         "2R": null
       },
       "levels": {
-        "ema10": 279.049285,
-        "ema21": 288.061688,
-        "sma50": 316.7934,
-        "sma200": 335.884196,
+        "ema10": 281.978506,
+        "ema21": 288.70699,
+        "sma50": 315.7058,
+        "sma200": 335.817996,
         "avwap_earn": null,
-        "chandelier": 293.221351
+        "chandelier": 270.420832
       },
       "flags": [
         "sector_lag",
         "weekly_below"
       ],
       "exits": [
-        "X3"
+        "X4"
       ],
       "add": {
         "id": "A1",
@@ -328,18 +328,18 @@
       "rejected_by": [],
       "call": {
         "ticker": "GOOGL",
-        "action": "sell",
-        "action_label": "卖出",
+        "action": "trim",
+        "action_label": "减仓",
         "block": "",
-        "line": "GOOGL：收盘 274.96 跌破吊灯移动止损 293.22",
-        "code": "X3",
-        "name": "跌破吊灯移动止损",
-        "c_tag": "X3",
+        "line": "GOOGL：放量跌破 50 日均线或财报锚定均价，规则是减半",
+        "code": "X4",
+        "name": "跌破均线减仓",
+        "c_tag": "X4",
         "checks": [
           {
-            "label": "跌破吊灯移动止损",
+            "label": "跌破均线减仓",
             "pass": true,
-            "text": "收盘 274.96 跌破吊灯移动止损 293.22"
+            "text": "收盘 295.16 相对 50 日均线 315.71，量比 2.03"
           },
           {
             "label": "突破失败",
@@ -349,7 +349,7 @@
         ],
         "confirmation": [],
         "plan": {
-          "text": "卖出剩余仓位。",
+          "text": "减一部分，不是一次性清仓。",
           "entry": null,
           "stop": 145,
           "shares": 0,
@@ -357,23 +357,23 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 293.22 后，这条就不再成立。",
+        "invalidate": "收盘回到 50 日均线 315.71 之上且不再放量，减半条件取消。",
         "pending": [
           "X2"
         ]
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "META",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
-      "pivot": null,
-      "atr14": 25.453782,
-      "rs_rank": 42,
-      "rvol": 0.51807,
+      "pivot": 648.450012,
+      "atr14": 25.067797,
+      "rs_rank": 47,
+      "rvol": 0.906171,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -381,12 +381,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 609.70518,
-        "ema21": 621.332774,
-        "sma50": 671.339301,
-        "sma200": 626.667832,
+        "ema10": 614.026051,
+        "ema21": 622.436155,
+        "sma50": 670.704199,
+        "sma200": 626.594474,
         "avwap_earn": null,
-        "chandelier": 574.058144
+        "chandelier": 574.705503
       },
       "flags": [
         "sector_lag"
@@ -399,7 +399,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "META：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 628.96，没有站上 50 日均线，相对强度排名 42",
+        "line": "META：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 633.47，没有站上 50 日均线，相对强度排名 47",
         "code": null,
         "name": "",
         "c_tag": "C1:0",
@@ -415,13 +415,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.76，门槛 1.2"
+            "text": "0.82，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 50.3，近 10 日最低 30.3，没有形成拐头"
+            "text": "相对强弱指数 51.4，近 10 日最低 30.3，没有形成拐头"
           }
         ],
         "plan": null,
@@ -430,16 +430,16 @@
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "TSLA",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 19.683917,
-      "rs_rank": 53,
-      "rvol": 0.73187,
+      "atr14": 19.492209,
+      "rs_rank": 42,
+      "rvol": 1.279534,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -447,15 +447,16 @@
         "2R": null
       },
       "levels": {
-        "ema10": 382.675076,
-        "ema21": 381.491341,
-        "sma50": 377.844598,
-        "sma200": 381.004749,
+        "ema10": 388.321427,
+        "ema21": 384.422129,
+        "sma50": 378.833799,
+        "sma200": 380.988049,
         "avwap_earn": null,
-        "chandelier": 360.083409
+        "chandelier": 362.996425
       },
       "flags": [
-        "sector_lag"
+        "sector_lag",
+        "weekly_below"
       ],
       "exits": [],
       "add": null,
@@ -465,10 +466,10 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "TSLA：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 400.00，在 50 日均线之上，相对强度排名 53",
+        "line": "TSLA：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 413.73，在 50 日均线之上，相对强度排名 42",
         "code": null,
         "name": "",
-        "c_tag": "C1:0",
+        "c_tag": "C1:1",
         "checks": [],
         "confirmation": [
           {
@@ -480,14 +481,14 @@
           {
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
-            "pass": false,
-            "text": "0.97，门槛 1.2"
+            "pass": true,
+            "text": "1.20，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 56.4，近 10 日最低 37.8，没有形成拐头"
+            "text": "相对强弱指数 60.0，近 10 日最低 37.8，没有形成拐头"
           }
         ],
         "plan": null,
@@ -496,16 +497,16 @@
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "AVGO",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 19.419044,
-      "rs_rank": 11,
-      "rvol": 0.648847,
+      "atr14": 19.280542,
+      "rs_rank": 6,
+      "rvol": 1.359052,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -513,12 +514,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 319.188849,
-        "ema21": 326.268239,
-        "sma50": 339.8392,
-        "sma200": 366.292146,
+        "ema10": 320.118147,
+        "ema21": 326.089307,
+        "sma50": 339.186,
+        "sma200": 366.266873,
         "avwap_earn": null,
-        "chandelier": 316.329066
+        "chandelier": 316.376835
       },
       "flags": [
         "hi_vol",
@@ -533,7 +534,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "AVGO：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 312.34，在 200 日均线之下，相对强度排名 11",
+        "line": "AVGO：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 324.30，在 200 日均线之下，相对强度排名 6",
         "code": null,
         "name": "",
         "c_tag": "C1:1",
@@ -549,13 +550,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.86，门槛 1.2"
+            "text": "0.85，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 40.8，落在 40–50，且 44.7 高于前一日 40.8"
+            "text": "相对强弱指数 近 10 日最低 40.8，落在 40–50，且 48.6 高于前一日 44.7"
           }
         ],
         "plan": null,
@@ -564,18 +565,16 @@
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "JPM",
       "regime": "RED",
-      "signals": [
-        "A1"
-      ],
+      "signals": [],
       "entry": null,
       "stop": null,
       "pivot": 359.799988,
-      "atr14": 8.033937,
-      "rs_rank": 22,
-      "rvol": 0.466868,
+      "atr14": 7.805083,
+      "rs_rank": 16,
+      "rvol": 1.25859,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -583,12 +582,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 323.54237,
-        "ema21": 328.962652,
-        "sma50": 334.399189,
-        "sma200": 322.972953,
+        "ema10": 323.318302,
+        "ema21": 328.357866,
+        "sma50": 333.886705,
+        "sma200": 323.0932,
         "avwap_earn": null,
-        "chandelier": 336.782408
+        "chandelier": 337.170027
       },
       "flags": [
         "weekly_below"
@@ -596,19 +595,14 @@
       "exits": [
         "X3"
       ],
-      "add": {
-        "id": "A1",
-        "shares_model": 7,
-        "shares": 7,
-        "detail": "浮盈已到 1R。规则允许加仓不超过原仓位的一半（7 股）。"
-      },
+      "add": null,
       "rejected_by": [],
       "call": {
         "ticker": "JPM",
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "JPM：收盘 322.96 跌破吊灯移动止损 336.78",
+        "line": "JPM：收盘 322.31 跌破吊灯移动止损 337.17",
         "code": "X3",
         "name": "跌破吊灯移动止损",
         "c_tag": "X3",
@@ -616,7 +610,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 322.96 跌破吊灯移动止损 336.78"
+            "text": "收盘 322.31 跌破吊灯移动止损 337.17"
           },
           {
             "label": "突破失败",
@@ -634,23 +628,23 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 336.78 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 337.17 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "UNH",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 15.055647,
+      "atr14": 14.335959,
       "rs_rank": 37,
-      "rvol": 0.477912,
+      "rvol": 1.135184,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -658,12 +652,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 358.068189,
-        "ema21": 373.093881,
-        "sma50": 386.011201,
-        "sma200": 367.310427,
+        "ema10": 357.533974,
+        "ema21": 371.460801,
+        "sma50": 385.575801,
+        "sma200": 367.691794,
         "avwap_earn": null,
-        "chandelier": 374.392134
+        "chandelier": 375.532928
       },
       "flags": [
         "weekly_below"
@@ -679,7 +673,7 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "UNH：最低价碰到止损 460.00；收盘 351.41 跌破吊灯移动止损 374.39",
+        "line": "UNH：最低价碰到止损 460.00；收盘 355.13 跌破吊灯移动止损 375.53",
         "code": "X1",
         "name": "固定止损、跌破吊灯移动止损",
         "c_tag": "X1+X3",
@@ -692,7 +686,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 351.41 跌破吊灯移动止损 374.39"
+            "text": "收盘 355.13 跌破吊灯移动止损 375.53"
           },
           {
             "label": "突破失败",
@@ -710,14 +704,14 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 374.39 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 375.53 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "XOM",
       "regime": "RED",
       "signals": [
@@ -726,9 +720,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 3.873116,
+      "atr14": 3.836465,
       "rs_rank": 94,
-      "rvol": 0.615463,
+      "rvol": 1.954152,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -736,18 +730,19 @@
         "2R": null
       },
       "levels": {
-        "ema10": 161.25583,
-        "ema21": 164.672037,
-        "sma50": 167.909426,
-        "sma200": 155.092045,
+        "ema10": 161.300225,
+        "ema21": 164.38367,
+        "sma50": 167.889142,
+        "sma200": 155.16438,
         "avwap_earn": null,
-        "chandelier": 175.536009
+        "chandelier": 175.613357
       },
       "flags": [
         "sector_lag"
       ],
       "exits": [
-        "X3"
+        "X3",
+        "X4"
       ],
       "add": {
         "id": "A1",
@@ -761,15 +756,20 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "XOM：收盘 160.18 跌破吊灯移动止损 175.54",
+        "line": "XOM：收盘 161.50 跌破吊灯移动止损 175.61；放量跌破 50 日均线或财报锚定均价，规则是减半",
         "code": "X3",
-        "name": "跌破吊灯移动止损",
-        "c_tag": "X3",
+        "name": "跌破吊灯移动止损、跌破均线减仓",
+        "c_tag": "X3+X4",
         "checks": [
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 160.18 跌破吊灯移动止损 175.54"
+            "text": "收盘 161.50 跌破吊灯移动止损 175.61"
+          },
+          {
+            "label": "跌破均线减仓",
+            "pass": true,
+            "text": "收盘 161.50 相对 50 日均线 167.89，量比 1.95"
           },
           {
             "label": "突破失败",
@@ -787,23 +787,23 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 175.54 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 175.61 后，这条就不再成立。收盘回到 50 日均线 167.89 之上且不再放量，减半条件取消。",
         "pending": [
           "X2"
         ]
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "JNJ",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": 288.809785,
-      "atr14": 6.51946,
-      "rs_rank": 68,
-      "rvol": 0.420984,
+      "atr14": 6.473785,
+      "rs_rank": 63,
+      "rvol": 1.804146,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -811,12 +811,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 273.878793,
-        "ema21": 272.645262,
-        "sma50": 266.679307,
-        "sma200": 248.988056,
+        "ema10": 273.348101,
+        "ema21": 272.492055,
+        "sma50": 266.7255,
+        "sma200": 249.145433,
         "avwap_earn": null,
-        "chandelier": 269.409169
+        "chandelier": 269.489196
       },
       "flags": [],
       "exits": [],
@@ -827,10 +827,10 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "JNJ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 275.51，在 50 日均线之上，相对强度排名 68",
+        "line": "JNJ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 270.96，在 50 日均线之上，相对强度排名 63",
         "code": null,
         "name": "",
-        "c_tag": "C1:1",
+        "c_tag": "C1:0",
         "checks": [],
         "confirmation": [
           {
@@ -848,8 +848,8 @@
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "相对强弱指数 近 10 日最低 44.6，落在 40–50，且 54.1 高于前一日 52.6"
+            "pass": false,
+            "text": "相对强弱指数 49.3，近 10 日最低 44.6，没有形成拐头"
           }
         ],
         "plan": null,
@@ -858,16 +858,16 @@
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "V",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": 441.412931,
-      "atr14": 9.287537,
-      "rs_rank": 78,
-      "rvol": 0.542318,
+      "atr14": 8.994856,
+      "rs_rank": 84,
+      "rvol": 2.049627,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -875,12 +875,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 418.297479,
-        "ema21": 415.095409,
-        "sma50": 397.87102,
-        "sma200": 349.820618,
+        "ema10": 420.197938,
+        "ema21": 416.336736,
+        "sma50": 399.093829,
+        "sma200": 350.352806,
         "avwap_earn": null,
-        "chandelier": 415.074421
+        "chandelier": 415.563899
       },
       "flags": [],
       "exits": [],
@@ -891,265 +891,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "V：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 429.56，在 50 日均线之上，相对强度排名 78",
-        "code": null,
-        "name": "",
-        "c_tag": "C1:1",
-        "checks": [],
-        "confirmation": [
-          {
-            "id": "rs_high",
-            "label": "相对强度线处在近一年高点",
-            "pass": false,
-            "text": "没有处在近一年高点"
-          },
-          {
-            "id": "udvol",
-            "label": "放量上涨量 / 放量下跌量",
-            "pass": false,
-            "text": "1.03，门槛 1.2"
-          },
-          {
-            "id": "momentum",
-            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "相对强弱指数 近 10 日最低 43.9，落在 40–50，且 62.0 高于前一日 59.3"
-          }
-        ],
-        "plan": null,
-        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
-        "pending": []
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "MA",
-      "regime": "RED",
-      "signals": [],
-      "entry": null,
-      "stop": null,
-      "pivot": 681.98999,
-      "atr14": 14.491742,
-      "rs_rank": 63,
-      "rvol": 0.528261,
-      "shares": 0,
-      "risk_usd": 0,
-      "r_targets": {
-        "1R": null,
-        "2R": null
-      },
-      "levels": {
-        "ema10": 649.583476,
-        "ema21": 643.37835,
-        "sma50": 613.386772,
-        "sma200": 545.308302,
-        "avwap_earn": null,
-        "chandelier": 640.75718
-      },
-      "flags": [],
-      "exits": [],
-      "add": null,
-      "rejected_by": [],
-      "call": {
-        "ticker": "MA",
-        "action": "watch",
-        "action_label": "观望",
-        "block": "",
-        "line": "MA：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 666.96，在 50 日均线之上，相对强度排名 63",
-        "code": null,
-        "name": "",
-        "c_tag": "C1:1",
-        "checks": [],
-        "confirmation": [
-          {
-            "id": "rs_high",
-            "label": "相对强度线处在近一年高点",
-            "pass": false,
-            "text": "没有处在近一年高点"
-          },
-          {
-            "id": "udvol",
-            "label": "放量上涨量 / 放量下跌量",
-            "pass": false,
-            "text": "1.14，门槛 1.2"
-          },
-          {
-            "id": "momentum",
-            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "相对强弱指数 近 10 日最低 45.9，落在 40–50，且 62.9 高于前一日 60.5"
-          }
-        ],
-        "plan": null,
-        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
-        "pending": []
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "COST",
-      "regime": "RED",
-      "signals": [],
-      "entry": null,
-      "stop": null,
-      "pivot": 1098.0,
-      "atr14": 18.288175,
-      "rs_rank": 99,
-      "rvol": 0.56073,
-      "shares": 0,
-      "risk_usd": 0,
-      "r_targets": {
-        "1R": null,
-        "2R": null
-      },
-      "levels": {
-        "ema10": 1075.034751,
-        "ema21": 1048.995895,
-        "sma50": 975.647227,
-        "sma200": 952.289189,
-        "avwap_earn": null,
-        "chandelier": 1047.417047
-      },
-      "flags": [
-        "extended"
-      ],
-      "exits": [],
-      "add": null,
-      "rejected_by": [],
-      "call": {
-        "ticker": "COST",
-        "action": "watch",
-        "action_label": "观望",
-        "block": "",
-        "line": "COST：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1097.81，在 50 日均线之上，相对强度排名 99",
-        "code": null,
-        "name": "",
-        "c_tag": "C1:1",
-        "checks": [],
-        "confirmation": [
-          {
-            "id": "rs_high",
-            "label": "相对强度线处在近一年高点",
-            "pass": false,
-            "text": "没有处在近一年高点"
-          },
-          {
-            "id": "udvol",
-            "label": "放量上涨量 / 放量下跌量",
-            "pass": true,
-            "text": "2.16，门槛 1.2"
-          },
-          {
-            "id": "momentum",
-            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": false,
-            "text": "相对强弱指数 72.4，近 10 日最低 67.6，没有形成拐头"
-          }
-        ],
-        "plan": null,
-        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
-        "pending": []
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "LLY",
-      "regime": "RED",
-      "signals": [],
-      "entry": null,
-      "stop": null,
-      "pivot": 1475.25,
-      "atr14": 41.094615,
-      "rs_rank": 89,
-      "rvol": 0.645807,
-      "shares": 0,
-      "risk_usd": 0,
-      "r_targets": {
-        "1R": null,
-        "2R": null
-      },
-      "levels": {
-        "ema10": 1388.786261,
-        "ema21": 1372.91326,
-        "sma50": 1285.539556,
-        "sma200": 1122.210108,
-        "avwap_earn": null,
-        "chandelier": 1352.394811
-      },
-      "flags": [],
-      "exits": [],
-      "add": null,
-      "rejected_by": [],
-      "call": {
-        "ticker": "LLY",
-        "action": "watch",
-        "action_label": "观望",
-        "block": "",
-        "line": "LLY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1392.38，在 50 日均线之上，相对强度排名 89",
-        "code": null,
-        "name": "",
-        "c_tag": "C1:1",
-        "checks": [],
-        "confirmation": [
-          {
-            "id": "rs_high",
-            "label": "相对强度线处在近一年高点",
-            "pass": false,
-            "text": "没有处在近一年高点"
-          },
-          {
-            "id": "udvol",
-            "label": "放量上涨量 / 放量下跌量",
-            "pass": false,
-            "text": "1.14，门槛 1.2"
-          },
-          {
-            "id": "momentum",
-            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "相对强弱指数 近 10 日最低 49.7，落在 40–50，且 56.4 高于前一日 56.3"
-          }
-        ],
-        "plan": null,
-        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
-        "pending": []
-      }
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "HD",
-      "regime": "RED",
-      "signals": [],
-      "entry": null,
-      "stop": null,
-      "pivot": 363.649994,
-      "atr14": 9.151656,
-      "rs_rank": 58,
-      "rvol": 0.606841,
-      "shares": 0,
-      "risk_usd": 0,
-      "r_targets": {
-        "1R": null,
-        "2R": null
-      },
-      "levels": {
-        "ema10": 350.055428,
-        "ema21": 342.713559,
-        "sma50": 318.995803,
-        "sma200": 328.142762,
-        "avwap_earn": null,
-        "chandelier": 337.233723
-      },
-      "flags": [],
-      "exits": [],
-      "add": null,
-      "rejected_by": [],
-      "call": {
-        "ticker": "HD",
-        "action": "watch",
-        "action_label": "观望",
-        "block": "",
-        "line": "HD：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 362.15，在 50 日均线之上，相对强度排名 58",
+        "line": "V：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 428.75，在 50 日均线之上，相对强度排名 84",
         "code": null,
         "name": "",
         "c_tag": "C1:0",
@@ -1165,13 +907,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.99，门槛 1.2"
+            "text": "1.09，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 68.9，近 10 日最低 53.3，没有形成拐头"
+            "text": "相对强弱指数 61.3，近 10 日最低 43.9，没有形成拐头"
           }
         ],
         "plan": null,
@@ -1180,16 +922,16 @@
       }
     },
     {
-      "date": "2026-11-27",
-      "ticker": "PG",
+      "date": "2026-11-30",
+      "ticker": "MA",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
-      "pivot": 174.559998,
-      "atr14": 3.060953,
-      "rs_rank": 84,
-      "rvol": 0.514834,
+      "pivot": 681.98999,
+      "atr14": 14.1459,
+      "rs_rank": 68,
+      "rvol": 1.604275,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -1197,23 +939,87 @@
         "2R": null
       },
       "levels": {
-        "ema10": 170.706578,
-        "ema21": 167.731759,
-        "sma50": 158.364192,
-        "sma200": 148.790096,
+        "ema10": 652.162847,
+        "ema21": 645.232138,
+        "sma50": 615.374485,
+        "sma200": 546.002761,
         "avwap_earn": null,
-        "chandelier": 165.475546
+        "chandelier": 641.315494
       },
       "flags": [],
       "exits": [],
       "add": null,
       "rejected_by": [],
       "call": {
-        "ticker": "PG",
+        "ticker": "MA",
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "PG：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 172.86，在 50 日均线之上，相对强度排名 84",
+        "line": "MA：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 663.77，在 50 日均线之上，相对强度排名 68",
+        "code": null,
+        "name": "",
+        "c_tag": "C1:0",
+        "checks": [],
+        "confirmation": [
+          {
+            "id": "rs_high",
+            "label": "相对强度线处在近一年高点",
+            "pass": false,
+            "text": "没有处在近一年高点"
+          },
+          {
+            "id": "udvol",
+            "label": "放量上涨量 / 放量下跌量",
+            "pass": false,
+            "text": "1.15，门槛 1.2"
+          },
+          {
+            "id": "momentum",
+            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
+            "pass": false,
+            "text": "相对强弱指数 61.1，近 10 日最低 45.9，没有形成拐头"
+          }
+        ],
+        "plan": null,
+        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
+        "pending": []
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "COST",
+      "regime": "RED",
+      "signals": [],
+      "entry": null,
+      "stop": null,
+      "pivot": 1101.300049,
+      "atr14": 18.316166,
+      "rs_rank": 78,
+      "rvol": 1.795077,
+      "shares": 0,
+      "risk_usd": 0,
+      "r_targets": {
+        "1R": null,
+        "2R": null
+      },
+      "levels": {
+        "ema10": 1075.888429,
+        "ema21": 1051.789903,
+        "sma50": 979.85061,
+        "sma200": 952.851886,
+        "avwap_earn": null,
+        "chandelier": 1047.318994
+      },
+      "flags": [],
+      "exits": [],
+      "add": null,
+      "rejected_by": [],
+      "call": {
+        "ticker": "COST",
+        "action": "watch",
+        "action_label": "观望",
+        "block": "",
+        "line": "COST：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1079.73，在 50 日均线之上，相对强度排名 78",
         "code": null,
         "name": "",
         "c_tag": "C1:1",
@@ -1229,13 +1035,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": true,
-            "text": "2.37，门槛 1.2"
+            "text": "1.71，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 66.3，近 10 日最低 59.1，没有形成拐头"
+            "text": "相对强弱指数 64.0，近 10 日最低 64.0，没有形成拐头"
           }
         ],
         "plan": null,
@@ -1244,16 +1050,16 @@
       }
     },
     {
-      "date": "2026-11-27",
-      "ticker": "SPY",
+      "date": "2026-11-30",
+      "ticker": "LLY",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
-      "pivot": 775.640015,
-      "atr14": 15.350458,
-      "rs_rank": 32,
-      "rvol": 0.799089,
+      "pivot": 1475.25,
+      "atr14": 40.719998,
+      "rs_rank": 99,
+      "rvol": 1.814273,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -1261,12 +1067,204 @@
         "2R": null
       },
       "levels": {
-        "ema10": 725.878679,
-        "ema21": 736.526219,
-        "sma50": 757.203196,
-        "sma200": 730.980739,
+        "ema10": 1389.792385,
+        "ema21": 1374.859322,
+        "sma50": 1290.395303,
+        "sma200": 1124.021578,
         "avwap_earn": null,
-        "chandelier": 735.643131
+        "chandelier": 1353.090504
+      },
+      "flags": [],
+      "exits": [],
+      "add": null,
+      "rejected_by": [],
+      "call": {
+        "ticker": "LLY",
+        "action": "watch",
+        "action_label": "观望",
+        "block": "",
+        "line": "LLY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1394.32，在 50 日均线之上，相对强度排名 99",
+        "code": null,
+        "name": "",
+        "c_tag": "C1:1",
+        "checks": [],
+        "confirmation": [
+          {
+            "id": "rs_high",
+            "label": "相对强度线处在近一年高点",
+            "pass": false,
+            "text": "没有处在近一年高点"
+          },
+          {
+            "id": "udvol",
+            "label": "放量上涨量 / 放量下跌量",
+            "pass": false,
+            "text": "1.15，门槛 1.2"
+          },
+          {
+            "id": "momentum",
+            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
+            "pass": true,
+            "text": "相对强弱指数 近 10 日最低 49.7，落在 40–50，且 56.7 高于前一日 56.4"
+          }
+        ],
+        "plan": null,
+        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
+        "pending": []
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "HD",
+      "regime": "RED",
+      "signals": [],
+      "entry": null,
+      "stop": null,
+      "pivot": 363.649994,
+      "atr14": 9.044394,
+      "rs_rank": 53,
+      "rvol": 1.499697,
+      "shares": 0,
+      "risk_usd": 0,
+      "r_targets": {
+        "1R": null,
+        "2R": null
+      },
+      "levels": {
+        "ema10": 351.00717,
+        "ema21": 343.856873,
+        "sma50": 320.102003,
+        "sma200": 328.009572,
+        "avwap_earn": null,
+        "chandelier": 337.391282
+      },
+      "flags": [],
+      "exits": [],
+      "add": null,
+      "rejected_by": [],
+      "call": {
+        "ticker": "HD",
+        "action": "watch",
+        "action_label": "观望",
+        "block": "",
+        "line": "HD：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 355.29，在 50 日均线之上，相对强度排名 53",
+        "code": null,
+        "name": "",
+        "c_tag": "C1:0",
+        "checks": [],
+        "confirmation": [
+          {
+            "id": "rs_high",
+            "label": "相对强度线处在近一年高点",
+            "pass": false,
+            "text": "没有处在近一年高点"
+          },
+          {
+            "id": "udvol",
+            "label": "放量上涨量 / 放量下跌量",
+            "pass": false,
+            "text": "1.00，门槛 1.2"
+          },
+          {
+            "id": "momentum",
+            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
+            "pass": false,
+            "text": "相对强弱指数 61.9，近 10 日最低 53.3，没有形成拐头"
+          }
+        ],
+        "plan": null,
+        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
+        "pending": []
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "PG",
+      "regime": "RED",
+      "signals": [],
+      "entry": null,
+      "stop": null,
+      "pivot": 174.559998,
+      "atr14": 2.973026,
+      "rs_rank": 89,
+      "rvol": 1.108322,
+      "shares": 0,
+      "risk_usd": 0,
+      "r_targets": {
+        "1R": null,
+        "2R": null
+      },
+      "levels": {
+        "ema10": 171.116293,
+        "ema21": 168.207055,
+        "sma50": 158.914847,
+        "sma200": 148.866021,
+        "avwap_earn": null,
+        "chandelier": 165.638932
+      },
+      "flags": [],
+      "exits": [],
+      "add": null,
+      "rejected_by": [],
+      "call": {
+        "ticker": "PG",
+        "action": "watch",
+        "action_label": "观望",
+        "block": "",
+        "line": "PG：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 172.96，在 50 日均线之上，相对强度排名 89",
+        "code": null,
+        "name": "",
+        "c_tag": "C1:1",
+        "checks": [],
+        "confirmation": [
+          {
+            "id": "rs_high",
+            "label": "相对强度线处在近一年高点",
+            "pass": false,
+            "text": "没有处在近一年高点"
+          },
+          {
+            "id": "udvol",
+            "label": "放量上涨量 / 放量下跌量",
+            "pass": true,
+            "text": "2.98，门槛 1.2"
+          },
+          {
+            "id": "momentum",
+            "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
+            "pass": false,
+            "text": "相对强弱指数 66.4，近 10 日最低 59.1，没有形成拐头"
+          }
+        ],
+        "plan": null,
+        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
+        "pending": []
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "SPY",
+      "regime": "RED",
+      "signals": [],
+      "entry": null,
+      "stop": null,
+      "pivot": 775.640015,
+      "atr14": 14.783995,
+      "rs_rank": 32,
+      "rvol": 1.184936,
+      "shares": 0,
+      "risk_usd": 0,
+      "r_targets": {
+        "1R": null,
+        "2R": null
+      },
+      "levels": {
+        "ema10": 727.158916,
+        "ema21": 736.198379,
+        "sma50": 756.627795,
+        "sma200": 731.265389,
+        "avwap_earn": null,
+        "chandelier": 736.449355
       },
       "flags": [
         "weekly_below"
@@ -1279,7 +1277,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "SPY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 728.32，在 200 日均线之下，相对强度排名 32",
+        "line": "SPY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 732.92，没有站上 50 日均线，相对强度排名 32",
         "code": null,
         "name": "",
         "c_tag": "C1:1",
@@ -1295,13 +1293,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.51，门槛 1.2"
+            "text": "0.50，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 45.1，近 10 日最低 24.9，没有形成拐头"
+            "text": "相对强弱指数 47.0，近 10 日最低 24.9，没有形成拐头"
           }
         ],
         "plan": null,
@@ -1310,16 +1308,16 @@
       }
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "ticker": "QQQ",
       "regime": "RED",
       "signals": [],
       "entry": null,
       "stop": null,
       "pivot": null,
-      "atr14": 21.245669,
-      "rs_rank": 16,
-      "rvol": 0.750203,
+      "atr14": 20.497409,
+      "rs_rank": 27,
+      "rvol": 1.056994,
       "shares": 0,
       "risk_usd": 0,
       "r_targets": {
@@ -1327,12 +1325,12 @@
         "2R": null
       },
       "levels": {
-        "ema10": 649.550738,
-        "ema21": 665.395271,
-        "sma50": 705.715983,
-        "sma200": 682.743734,
+        "ema10": 651.114244,
+        "ema21": 664.736612,
+        "sma50": 704.465002,
+        "sma200": 683.041479,
         "avwap_earn": null,
-        "chandelier": 669.89523
+        "chandelier": 662.913165
       },
       "flags": [
         "weekly_below"
@@ -1345,7 +1343,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "QQQ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 650.99，在 200 日均线之下，相对强度排名 16",
+        "line": "QQQ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 658.15，在 200 日均线之下，相对强度排名 27",
         "code": null,
         "name": "",
         "c_tag": "C1:0",
@@ -1367,7 +1365,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 44.0，近 10 日最低 26.6，没有形成拐头"
+            "text": "相对强弱指数 46.2，近 10 日最低 26.6，没有形成拐头"
           }
         ],
         "plan": null,

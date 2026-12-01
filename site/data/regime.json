@@ -1,15 +1,15 @@
 {
-  "score": 0,
-  "score_raw_before_lock": 0,
+  "score": 1,
+  "score_raw_before_lock": 1,
   "regime": "RED",
   "distribution_count": 9,
   "distribution_penalty": true,
-  "vix": 23.809999,
-  "vix3m": 23.82,
-  "vix_ratio": 0.99958,
+  "vix": 21.959999,
+  "vix3m": 22.629999,
+  "vix_ratio": 0.970393,
   "vix_lock": true,
-  "breadth_above_50": 0.45,
-  "breadth_above_200": 0.65,
+  "breadth_above_50": 0.5,
+  "breadth_above_200": 0.7,
   "breadth_n": 20,
   "risk_mult": 0.0,
   "exposure_cap": 0.35,
@@ -31,18 +31,17 @@
       "id": "IDX",
       "level": "primary",
       "title": "指数跌破 200 日均线",
-      "detail": "SPY、QQQ 收盘在 200 日均线下方。核心指数桶减半；重新站上并连续 2 天收在均线上方后再分三批买回"
+      "detail": "QQQ 收盘在 200 日均线下方。核心指数桶减半；重新站上并连续 2 天收在均线上方后再分三批买回"
     }
   ],
   "index_below_200": [
-    "SPY",
     "QQQ"
   ],
   "breadth_approximate": true,
   "breadth_note": "宽度用观察列表（含持仓）计算，不是标普 500 全成分。只作近似。",
   "parts": {
     "spy_above_50": false,
-    "spy_above_200_stack": false,
+    "spy_above_200_stack": true,
     "qqq_above_50": false,
     "breadth": false,
     "vix_contango": true

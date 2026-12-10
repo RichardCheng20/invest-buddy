@@ -323,9 +323,9 @@
     }
   ],
   "fear_greed": {
-    "score": 28.8,
-    "rating": "fear",
-    "rating_cn": "恐惧",
+    "score": 24.9,
+    "rating": "extreme fear",
+    "rating_cn": "极度恐惧",
     "date": "2026-12-10",
     "previous_close": 28.8,
     "previous_1_week": 41.9,
@@ -685,53 +685,53 @@
       },
       {
         "date": "2026-12-08",
-        "score": 28.8
+        "score": 27.9
       },
       {
         "date": "2026-12-09",
-        "score": 28.8
+        "score": 24.9
       },
       {
         "date": "2026-12-10",
-        "score": 28.8
+        "score": 24.9
       }
     ],
     "components": [
       {
         "id": "market_momentum_sp500",
         "name": "动量",
-        "score": 7.8,
+        "score": 1.6,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": 7258.07,
-        "raw_label": "标普 7,258"
+        "raw": 7055.7,
+        "raw_label": "标普 7,056"
       },
       {
         "id": "stock_price_strength",
         "name": "新高/新低",
-        "score": 30.8,
+        "score": 31.4,
         "rating": "fear",
         "rating_cn": "恐惧",
-        "raw": -7.11,
-        "raw_label": "原始值 -7.11"
+        "raw": -7.16,
+        "raw_label": "原始值 -7.16"
       },
       {
         "id": "stock_price_breadth",
         "name": "涨跌宽度",
-        "score": 60.0,
+        "score": 57.4,
         "rating": "greed",
         "rating_cn": "贪婪",
-        "raw": 616.52,
-        "raw_label": "原始值 616.52"
+        "raw": 589.4,
+        "raw_label": "原始值 589.40"
       },
       {
         "id": "put_call_options",
         "name": "看跌/看涨",
-        "score": 24.8,
+        "score": 18.8,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": 0.84,
-        "raw_label": "0.84"
+        "raw": 0.86,
+        "raw_label": "0.86"
       },
       {
         "id": "market_volatility_vix_50",
@@ -739,26 +739,26 @@
         "score": 50.0,
         "rating": "neutral",
         "rating_cn": "中性",
-        "raw": 20.17,
-        "raw_label": "VIX 21.46 / 50日 20.17"
+        "raw": 20.26,
+        "raw_label": "VIX 26.00 / 50日 20.26"
       },
       {
         "id": "junk_bond_demand",
         "name": "垃圾债需求",
-        "score": 14.4,
+        "score": 9.2,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": 1.28,
-        "raw_label": "原始值 1.28"
+        "raw": 1.3,
+        "raw_label": "原始值 1.30"
       },
       {
         "id": "safe_haven_demand",
         "name": "避险需求",
-        "score": 14.0,
+        "score": 5.6,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": -4.95,
-        "raw_label": "原始值 -4.95"
+        "raw": -8.16,
+        "raw_label": "原始值 -8.16"
       }
     ]
   },
@@ -1078,18 +1078,14 @@
     ]
   },
   "hy_oas": {
-    "date": "2026-12-07",
-    "value": 3.63,
+    "date": "2026-12-08",
+    "value": 3.6,
     "series": "BAMLH0A0HYM2",
     "source": "FRED 转载",
     "stale": false,
-    "change_1m": 0.21,
+    "change_1m": 0.18,
     "change_1m_date": "2026-11-06",
     "history": [
-      {
-        "date": "2026-09-15",
-        "value": 2.76
-      },
       {
         "date": "2026-09-16",
         "value": 2.7
@@ -1325,26 +1321,23 @@
       {
         "date": "2026-12-07",
         "value": 3.63
+      },
+      {
+        "date": "2026-12-08",
+        "value": 3.6
       }
     ],
     "reason": ""
   },
   "aaii": {
-    "date": "2026-12-03",
-    "bull": 0.4274,
-    "neutral": 0.2258,
-    "bear": 0.3468,
-    "spread": 0.0806,
+    "date": "2026-12-10",
+    "bull": 0.415,
+    "neutral": 0.226,
+    "bear": 0.358,
+    "spread": 0.057,
     "stale": false,
     "source": "AAII",
     "history": [
-      {
-        "date": "2025-12-11",
-        "bull": 0.4459,
-        "neutral": 0.2484,
-        "bear": 0.3057,
-        "spread": 0.1401
-      },
       {
         "date": "2025-12-18",
         "bull": 0.4414,
@@ -1701,17 +1694,24 @@
         "neutral": 0.2258,
         "bear": 0.3468,
         "spread": 0.0806
+      },
+      {
+        "date": "2026-12-10",
+        "bull": 0.415,
+        "neutral": 0.226,
+        "bear": 0.358,
+        "spread": 0.057
       }
     ]
   },
-  "line": "CNN 恐惧贪婪指数 29（偏恐惧，逆向偏多） · CBOE 股票看跌/看涨期权比 0.62（小于 1，正常，5日 0.59） · VIX/VIX3M 期限结构 0.94（小于 1，正常） · 高收益债利差 3.63 · AAII 散户看多减看空 +8.1（多空差不大）",
+  "line": "CNN 恐惧贪婪指数 25（极度恐惧，逆向偏多） · CBOE 股票看跌/看涨期权比 0.62（小于 1，正常，5日 0.59） · VIX/VIX3M 期限结构 0.94（小于 1，正常） · 高收益债利差 3.60 · AAII 散户看多减看空 +5.7（多空差不大）",
   "detail": [
-    "恐惧与贪婪 29（恐惧，2026-12-10）。前收 28.8，一周 41.9，一月 37.4，一年 36.4。",
-    "分项：动量 8，新高/新低 31，涨跌宽度 60，看跌/看涨 25，VIX 相对 50 日 50，垃圾债需求 14，避险需求 14。",
+    "恐惧与贪婪 25（极度恐惧，2026-12-10）。前收 28.8，一周 41.9，一月 37.4，一年 36.4。",
+    "分项：动量 2，新高/新低 31，涨跌宽度 57，看跌/看涨 19，VIX 相对 50 日 50，垃圾债需求 9，避险需求 6。",
     "看跌/看涨（CBOE 2026-12-09）：股票 0.62，合计 0.99。5日均股票 0.59 / 合计 0.91，10日均股票 0.58 / 合计 0.89。",
     "VIX 期限（CBOE 2026-12-09）：20.73 / 22.08 = 0.94，没有倒挂。",
-    "高收益债利差 3.63（FRED BAMLH0A0HYM2，2026-12-07）。较 2026-11-06 +0.21。",
-    "AAII（2026-12-03）：看多 42.7%，中性 22.6%，看空 34.7%，多空差 +8.1 个百分点。"
+    "高收益债利差 3.60（FRED BAMLH0A0HYM2，2026-12-08）。较 2026-11-06 +0.18。",
+    "AAII（2026-12-10）：看多 41.5%，中性 22.6%，看空 35.8%，多空差 +5.7 个百分点。"
   ],
   "confirm": "情绪只作对照，不计入环境分，门槛未改。CNN 恐惧与贪婪和 CBOE 日统计来自非官方接口。"
 }

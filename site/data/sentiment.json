@@ -323,7 +323,7 @@
     }
   ],
   "fear_greed": {
-    "score": 22.1,
+    "score": 21.8,
     "rating": "extreme fear",
     "rating_cn": "极度恐惧",
     "date": "2026-12-16",
@@ -685,49 +685,49 @@
       },
       {
         "date": "2026-12-14",
-        "score": 22.1
+        "score": 24.0
       },
       {
         "date": "2026-12-15",
-        "score": 22.1
+        "score": 21.9
       },
       {
         "date": "2026-12-16",
-        "score": 22.1
+        "score": 21.8
       }
     ],
     "components": [
       {
         "id": "market_momentum_sp500",
         "name": "动量",
-        "score": 1.2,
+        "score": 1.6,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": 6893.46,
-        "raw_label": "标普 6,893"
+        "raw": 6909.48,
+        "raw_label": "标普 6,909"
       },
       {
         "id": "stock_price_strength",
         "name": "新高/新低",
-        "score": 34.4,
+        "score": 34.6,
         "rating": "fear",
         "rating_cn": "恐惧",
-        "raw": -6.95,
-        "raw_label": "原始值 -6.95"
+        "raw": -6.99,
+        "raw_label": "原始值 -6.99"
       },
       {
         "id": "stock_price_breadth",
         "name": "涨跌宽度",
-        "score": 43.8,
+        "score": 37.4,
         "rating": "fear",
         "rating_cn": "恐惧",
-        "raw": 458.75,
-        "raw_label": "原始值 458.75"
+        "raw": 392.98,
+        "raw_label": "原始值 392.98"
       },
       {
         "id": "put_call_options",
         "name": "看跌/看涨",
-        "score": 12.6,
+        "score": 12.4,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
         "raw": 0.89,
@@ -739,26 +739,26 @@
         "score": 50.0,
         "rating": "neutral",
         "rating_cn": "中性",
-        "raw": 20.97,
-        "raw_label": "VIX 24.19 / 50日 20.97"
+        "raw": 20.98,
+        "raw_label": "VIX 24.80 / 50日 20.98"
       },
       {
         "id": "junk_bond_demand",
         "name": "垃圾债需求",
-        "score": 4.4,
+        "score": 5.6,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": 1.32,
-        "raw_label": "原始值 1.32"
+        "raw": 1.31,
+        "raw_label": "原始值 1.31"
       },
       {
         "id": "safe_haven_demand",
         "name": "避险需求",
-        "score": 8.0,
+        "score": 11.4,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": -8.3,
-        "raw_label": "原始值 -8.30"
+        "raw": -7.33,
+        "raw_label": "原始值 -7.33"
       }
     ]
   },
@@ -1078,18 +1078,14 @@
     ]
   },
   "hy_oas": {
-    "date": "2026-12-11",
-    "value": 3.8,
+    "date": "2026-12-14",
+    "value": 3.85,
     "series": "BAMLH0A0HYM2",
     "source": "FRED 转载",
     "stale": false,
-    "change_1m": 0.5,
-    "change_1m_date": "2026-11-11",
+    "change_1m": 0.62,
+    "change_1m_date": "2026-11-13",
     "history": [
-      {
-        "date": "2026-09-21",
-        "value": 2.66
-      },
       {
         "date": "2026-09-22",
         "value": 2.68
@@ -1325,6 +1321,10 @@
       {
         "date": "2026-12-11",
         "value": 3.8
+      },
+      {
+        "date": "2026-12-14",
+        "value": 3.85
       }
     ],
     "reason": ""
@@ -1704,13 +1704,13 @@
       }
     ]
   },
-  "line": "CNN 恐惧贪婪指数 22（极度恐惧，逆向偏多） · CBOE 股票看跌/看涨期权比 0.66（小于 1，正常，5日 0.63） · VIX/VIX3M 期限结构 0.98（小于 1，正常） · 高收益债利差 3.80 · AAII 散户看多减看空 +5.7（多空差不大）",
+  "line": "CNN 恐惧贪婪指数 22（极度恐惧，逆向偏多） · CBOE 股票看跌/看涨期权比 0.66（小于 1，正常，5日 0.63） · VIX/VIX3M 期限结构 0.98（小于 1，正常） · 高收益债利差 3.85 · AAII 散户看多减看空 +5.7（多空差不大）",
   "detail": [
     "恐惧与贪婪 22（极度恐惧，2026-12-16）。前收 22.1，一周 27.9，一月 31.1，一年 46.4。",
-    "分项：动量 1，新高/新低 34，涨跌宽度 44，看跌/看涨 13，VIX 相对 50 日 50，垃圾债需求 4，避险需求 8。",
+    "分项：动量 2，新高/新低 35，涨跌宽度 37，看跌/看涨 12，VIX 相对 50 日 50，垃圾债需求 6，避险需求 11。",
     "看跌/看涨（CBOE 2026-12-15）：股票 0.66，合计 1.04。5日均股票 0.63 / 合计 0.96，10日均股票 0.60 / 合计 0.91。",
     "VIX 期限（CBOE 2026-12-15）：25.40 / 25.83 = 0.98，没有倒挂。",
-    "高收益债利差 3.80（FRED BAMLH0A0HYM2，2026-12-11）。较 2026-11-11 +0.50。",
+    "高收益债利差 3.85（FRED BAMLH0A0HYM2，2026-12-14）。较 2026-11-13 +0.62。",
     "AAII（2026-12-10）：看多 41.5%，中性 22.6%，看空 35.8%，多空差 +5.7 个百分点。"
   ],
   "confirm": "情绪只作对照，不计入环境分，门槛未改。CNN 恐惧与贪婪和 CBOE 日统计来自非官方接口。"

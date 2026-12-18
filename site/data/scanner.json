@@ -1,39 +1,39 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "rows": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "AAPL",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 326.57,
-      "change_1d": -0.003387,
-      "change_5d": -0.072955,
-      "change_1m": -0.074296,
-      "sma20": 346.656498,
-      "sma50": 345.568706,
-      "sma200": 309.534531,
-      "ema10": 338.874552,
-      "ema21": 343.510971,
-      "dist_sma20": -0.057944,
-      "dist_ema10": -0.03631,
-      "dist_ema21": -0.049317,
-      "dist_sma50": -0.054978,
-      "dist_sma200": 0.055036,
-      "rsi14": 32.434102,
-      "atr14": 7.206123,
-      "atr_pct": 0.022066,
-      "rvol": 1.225551,
-      "vol_ratio_20": 1.267014,
-      "dollar_avg50": 15245354680.186064,
-      "rs_rank": 68,
-      "rs_raw": 0.035423,
-      "rs_3m": 1.059725,
-      "rs_6m": 1.170468,
+      "price": 328.730011,
+      "change_1d": 0.006614,
+      "change_5d": -0.037196,
+      "change_1m": -0.065869,
+      "sma20": 345.470499,
+      "sma50": 345.415018,
+      "sma200": 309.868915,
+      "ema10": 337.030091,
+      "ema21": 342.167248,
+      "dist_sma20": -0.048457,
+      "dist_ema10": -0.024627,
+      "dist_ema21": -0.039271,
+      "dist_sma50": -0.048304,
+      "dist_sma200": 0.060868,
+      "rsi14": 35.227811,
+      "atr14": 7.045583,
+      "atr_pct": 0.021433,
+      "rvol": 1.380496,
+      "vol_ratio_20": 1.398859,
+      "dollar_avg50": 15428774275.201265,
+      "rs_rank": 63,
+      "rs_raw": 0.038382,
+      "rs_3m": 1.036637,
+      "rs_6m": 1.144436,
       "high_52w": 360.829987,
       "low_52w": 242.57491,
-      "dist_52w_high": -0.094948,
-      "dist_52w_low": 0.346265,
+      "dist_52w_high": -0.088961,
+      "dist_52w_low": 0.355169,
       "above_sma50": false,
       "above_sma200": true,
       "stage2": false,
@@ -44,7 +44,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-28",
-      "earnings_in_days": 31,
+      "earnings_in_days": 30,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -53,9 +53,9 @@
       "entry": null,
       "stop": null,
       "pivot": 360.829987,
-      "c_score": 0,
+      "c_score": 1,
       "c_detail": {
-        "score": 0,
+        "score": 1,
         "items": [
           {
             "id": "rs_high",
@@ -67,13 +67,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.69，门槛 1.2"
+            "text": "0.78，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
-            "pass": false,
-            "text": "RSI 32.4，近 10 日最低 32.4，没有形成拐头"
+            "pass": true,
+            "text": "MACD 柱先连跌 3 根，最新一根转强"
           }
         ]
       },
@@ -81,12 +81,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 338.874552,
-        "ema21": 343.510971,
-        "sma50": 345.568706,
-        "sma200": 309.534531,
+        "ema10": 337.030091,
+        "ema21": 342.167248,
+        "sma50": 345.415018,
+        "sma200": 309.868915,
         "avwap_earn": null,
-        "chandelier": 337.428052
+        "chandelier": 337.755084
       },
       "flags": [
         "sector_lag"
@@ -98,7 +98,7 @@
       "base": {
         "kind": "flat",
         "pivot": 360.829987,
-        "base_low": 327.630005,
+        "base_low": 323.200012,
         "length": 25
       },
       "leader_pos": false,
@@ -121,12 +121,18 @@
       "exits": [
         "X3"
       ],
+      "add_signal": {
+        "id": "A1",
+        "shares_model": 10,
+        "shares": 10,
+        "detail": "浮盈已到 1R。规则允许加仓不超过原仓位的一半（10 股）。"
+      },
       "call": {
         "ticker": "AAPL",
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "AAPL：收盘 326.57 跌破吊灯移动止损 337.43",
+        "line": "AAPL：收盘 328.73 跌破吊灯移动止损 337.76",
         "code": "X3",
         "name": "跌破吊灯移动止损",
         "c_tag": "X3",
@@ -134,7 +140,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 326.57 跌破吊灯移动止损 337.43"
+            "text": "收盘 328.73 跌破吊灯移动止损 337.76"
           },
           {
             "label": "突破失败",
@@ -152,47 +158,49 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 337.43 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 337.76 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
       },
-      "signals": [],
+      "signals": [
+        "A1"
+      ],
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "MSFT",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 422.29,
-      "change_1d": 2.4e-05,
-      "change_5d": -0.077748,
-      "change_1m": -0.183178,
-      "sma20": 468.273001,
-      "sma50": 504.420019,
-      "sma200": 447.548132,
-      "ema10": 444.857473,
-      "ema21": 465.274002,
-      "dist_sma20": -0.098197,
-      "dist_ema10": -0.05073,
-      "dist_ema21": -0.092384,
-      "dist_sma50": -0.162821,
-      "dist_sma200": -0.056437,
-      "rsi14": 27.825181,
-      "atr14": 15.212531,
-      "atr_pct": 0.036024,
-      "rvol": 1.17951,
-      "vol_ratio_20": 1.110368,
-      "dollar_avg50": 13154151104.483559,
+      "price": 439.200012,
+      "change_1d": 0.040044,
+      "change_5d": -0.005435,
+      "change_1m": -0.130751,
+      "sma20": 464.867502,
+      "sma50": 502.629248,
+      "sma200": 447.730198,
+      "ema10": 443.828845,
+      "ema21": 462.90364,
+      "dist_sma20": -0.055215,
+      "dist_ema10": -0.010429,
+      "dist_ema21": -0.051206,
+      "dist_sma50": -0.126195,
+      "dist_sma200": -0.019052,
+      "rsi14": 37.169158,
+      "atr14": 15.53092,
+      "atr_pct": 0.035362,
+      "rvol": 1.32268,
+      "vol_ratio_20": 1.233272,
+      "dollar_avg50": 13287195294.313362,
       "rs_rank": 22,
-      "rs_raw": -0.037516,
-      "rs_3m": 0.928869,
-      "rs_6m": 1.184751,
+      "rs_raw": -0.023572,
+      "rs_3m": 0.943913,
+      "rs_6m": 1.203646,
       "high_52w": 558.071971,
       "low_52w": 347.871869,
-      "dist_52w_high": -0.243305,
-      "dist_52w_low": 0.213924,
+      "dist_52w_high": -0.213005,
+      "dist_52w_low": 0.262534,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -203,7 +211,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-27",
-      "earnings_in_days": 30,
+      "earnings_in_days": 29,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -212,9 +220,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "c_score": 1,
+      "c_score": 0,
       "c_detail": {
-        "score": 1,
+        "score": 0,
         "items": [
           {
             "id": "rs_high",
@@ -226,13 +234,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.35，门槛 1.2"
+            "text": "0.40，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
-            "pass": true,
-            "text": "MACD 柱先连跌 3 根，最新一根转强"
+            "pass": false,
+            "text": "RSI 37.2，近 10 日最低 27.2，没有形成拐头"
           }
         ]
       },
@@ -240,12 +248,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 444.857473,
-        "ema21": 465.274002,
-        "sma50": 504.420019,
-        "sma200": 447.548132,
+        "ema10": 443.828845,
+        "ema21": 462.90364,
+        "sma50": 502.629248,
+        "sma200": 447.730198,
         "avwap_earn": null,
-        "chandelier": 481.777504
+        "chandelier": 480.705615
       },
       "flags": [
         "sector_lag",
@@ -254,7 +262,41 @@
       "blockers": [
         "环境为防守，不开新的多头"
       ],
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "E3",
+          "ok": false,
+          "technical": true,
+          "pending_rs": null,
+          "reason": "环境为防守，不开新的多头",
+          "entry": 439.200012,
+          "stop": 415.903632,
+          "pivot": 443.828845,
+          "blurb": "收盘高于前收，成交量盖过近期下跌日，并贴近均线",
+          "facts": [
+            {
+              "label": "收盘上涨",
+              "pass": true,
+              "text": "收盘 439.20，前收 422.29"
+            },
+            {
+              "label": "量能",
+              "pass": true,
+              "text": "今日量 35083352，近 10 日下跌日最大量 31118000"
+            },
+            {
+              "label": "贴近均线",
+              "pass": true,
+              "text": "距 10 日均线 1.0%"
+            },
+            {
+              "label": "偏离",
+              "pass": true,
+              "text": "低于 50 日均线 4.08 倍 ATR，没有向上偏离过度"
+            }
+          ]
+        }
+      ],
       "base": null,
       "leader_pos": false,
       "leader_swing": false,
@@ -284,7 +326,7 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "MSFT：收盘 422.29 跌破吊灯移动止损 481.78；连续 3 根跳空高开",
+        "line": "MSFT：收盘 439.20 跌破吊灯移动止损 480.71；连续 3 根跳空高开",
         "code": "X3",
         "name": "跌破吊灯移动止损、高潮止盈",
         "c_tag": "X3+X6",
@@ -292,7 +334,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 422.29 跌破吊灯移动止损 481.78"
+            "text": "收盘 439.20 跌破吊灯移动止损 480.71"
           },
           {
             "label": "高潮止盈",
@@ -315,7 +357,7 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 481.78 后，这条就不再成立。高潮条件消失后，止盈可以停在已经减掉的部分。",
+        "invalidate": "收盘重新站上吊灯移动止损 480.71 后，这条就不再成立。高潮条件消失后，止盈可以停在已经减掉的部分。",
         "pending": [
           "X2"
         ]
@@ -324,38 +366,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "NVDA",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 123.28,
-      "change_1d": 0.034055,
-      "change_5d": -0.071827,
-      "change_1m": -0.20919,
-      "sma20": 140.181138,
-      "sma50": 177.680092,
-      "sma200": 198.837672,
-      "ema10": 130.223924,
-      "ema21": 142.393008,
-      "dist_sma20": -0.120566,
-      "dist_ema10": -0.053323,
-      "dist_ema21": -0.134227,
-      "dist_sma50": -0.306169,
-      "dist_sma200": -0.379997,
-      "rsi14": 33.017811,
-      "atr14": 9.182456,
-      "atr_pct": 0.074485,
-      "rvol": 1.240756,
-      "vol_ratio_20": 0.929241,
-      "dollar_avg50": 39876149209.319534,
+      "price": 137.770004,
+      "change_1d": 0.117537,
+      "change_5d": 0.097157,
+      "change_1m": -0.112375,
+      "sma20": 139.533682,
+      "sma50": 175.693671,
+      "sma200": 198.614916,
+      "ema10": 131.595938,
+      "ema21": 141.972735,
+      "dist_sma20": -0.01264,
+      "dist_ema10": 0.046917,
+      "dist_ema21": -0.029602,
+      "dist_sma50": -0.215851,
+      "dist_sma200": -0.306346,
+      "rsi14": 43.896873,
+      "atr14": 9.610853,
+      "atr_pct": 0.06976,
+      "rvol": 1.516603,
+      "vol_ratio_20": 1.157236,
+      "dollar_avg50": 40560624397.49427,
       "rs_rank": 1,
-      "rs_raw": -0.128402,
-      "rs_3m": 0.615156,
-      "rs_6m": 0.639672,
+      "rs_raw": -0.103223,
+      "rs_3m": 0.657555,
+      "rs_6m": 0.679155,
       "high_52w": 242.981645,
       "low_52w": 118.25,
-      "dist_52w_high": -0.492637,
-      "dist_52w_low": 0.042537,
+      "dist_52w_high": -0.433002,
+      "dist_52w_low": 0.165074,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -366,7 +408,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-02-24",
-      "earnings_in_days": 50,
+      "earnings_in_days": 49,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -389,13 +431,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.34，门槛 1.2"
+            "text": "0.39，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
             "pass": false,
-            "text": "RSI 33.0，近 10 日最低 29.5，没有形成拐头"
+            "text": "RSI 43.9，近 10 日最低 29.5，没有形成拐头"
           }
         ]
       },
@@ -403,12 +445,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 130.223924,
-        "ema21": 142.393008,
-        "sma50": 177.680092,
-        "sma200": 198.837672,
+        "ema10": 131.595938,
+        "ema21": 141.972735,
+        "sma50": 175.693671,
+        "sma200": 198.614916,
         "avwap_earn": null,
-        "chandelier": 143.310288
+        "chandelier": 142.509197
       },
       "flags": [
         "hi_vol",
@@ -438,22 +480,28 @@
       "risk_usd": 0,
       "rejected_by": [],
       "exits": [
-        "X3"
+        "X3",
+        "X4"
       ],
       "call": {
         "ticker": "NVDA",
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "NVDA：收盘 123.28 跌破21 日均线 142.39",
+        "line": "NVDA：收盘 137.77 跌破21 日均线 141.97；放量跌破 50 日均线或财报锚定均价，规则是减半",
         "code": "X3",
-        "name": "跌破吊灯移动止损",
-        "c_tag": "X3",
+        "name": "跌破吊灯移动止损、跌破均线减仓",
+        "c_tag": "X3+X4",
         "checks": [
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 123.28 跌破21 日均线 142.39"
+            "text": "收盘 137.77 跌破21 日均线 141.97"
+          },
+          {
+            "label": "跌破均线减仓",
+            "pass": true,
+            "text": "收盘 137.77 相对 50 日均线 175.69，量比 1.52"
           },
           {
             "label": "突破失败",
@@ -471,7 +519,7 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 143.31 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 142.51 后，这条就不再成立。收盘回到 50 日均线 175.69 之上且不再放量，减半条件取消。",
         "pending": [
           "X2"
         ]
@@ -480,41 +528,41 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "AMZN",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 250.29,
-      "change_1d": -0.002312,
-      "change_5d": -0.028189,
-      "change_1m": -0.028943,
-      "sma20": 255.205497,
-      "sma50": 256.395999,
-      "sma200": 249.267,
-      "ema10": 253.53206,
-      "ema21": 255.062861,
-      "dist_sma20": -0.019261,
-      "dist_ema10": -0.012788,
-      "dist_ema21": -0.018712,
-      "dist_sma50": -0.023815,
-      "dist_sma200": 0.004104,
-      "rsi14": 45.053099,
-      "atr14": 8.274829,
-      "atr_pct": 0.033061,
-      "rvol": 1.112735,
-      "vol_ratio_20": 1.144727,
-      "dollar_avg50": 11372082187.565825,
-      "rs_rank": 53,
-      "rs_raw": 0.025039,
-      "rs_3m": 1.088825,
-      "rs_6m": 1.116034,
+      "price": 259.429993,
+      "change_1d": 0.036518,
+      "change_5d": 0.038177,
+      "change_1m": 0.005971,
+      "sma20": 254.789997,
+      "sma50": 256.386199,
+      "sma200": 249.48005,
+      "ema10": 254.60441,
+      "ema21": 255.459873,
+      "dist_sma20": 0.018211,
+      "dist_ema10": 0.018953,
+      "dist_ema21": 0.015541,
+      "dist_sma50": 0.011872,
+      "dist_sma200": 0.039883,
+      "rsi14": 53.315266,
+      "atr14": 8.451168,
+      "atr_pct": 0.032576,
+      "rvol": 1.059638,
+      "vol_ratio_20": 1.087818,
+      "dollar_avg50": 11430190415.71213,
+      "rs_rank": 58,
+      "rs_raw": 0.038379,
+      "rs_3m": 1.083047,
+      "rs_6m": 1.099552,
       "high_52w": 287.200012,
       "low_52w": 196.0,
-      "dist_52w_high": -0.128517,
-      "dist_52w_low": 0.27699,
-      "above_sma50": false,
+      "dist_52w_high": -0.096692,
+      "dist_52w_low": 0.323622,
+      "above_sma50": true,
       "above_sma200": true,
-      "stage2": false,
+      "stage2": true,
       "weekly_ok": false,
       "flat_market": true,
       "sector_rs_ok": false,
@@ -522,7 +570,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-02-04",
-      "earnings_in_days": 36,
+      "earnings_in_days": 35,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -531,9 +579,9 @@
       "entry": null,
       "stop": null,
       "pivot": 274.869995,
-      "c_score": 0,
+      "c_score": 1,
       "c_detail": {
-        "score": 0,
+        "score": 1,
         "items": [
           {
             "id": "rs_high",
@@ -545,13 +593,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.66，门槛 1.2"
+            "text": "0.72，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
-            "pass": false,
-            "text": "RSI 45.1，近 10 日最低 44.5，没有形成拐头"
+            "pass": true,
+            "text": "RSI 近 10 日最低 44.5，落在 40–50，且 53.3 高于前一日 45.1"
           }
         ]
       },
@@ -559,12 +607,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 253.53206,
-        "ema21": 255.062861,
-        "sma50": 256.395999,
-        "sma200": 249.267,
+        "ema10": 254.60441,
+        "ema21": 255.459873,
+        "sma50": 256.386199,
+        "sma200": 249.48005,
         "avwap_earn": null,
-        "chandelier": 248.769744
+        "chandelier": 248.448743
       },
       "flags": [
         "flat_market",
@@ -575,7 +623,31 @@
         "环境为防守，不开新的多头",
         "50 日均线走平且价格反复穿越，均线类信号暂停"
       ],
-      "candidates": [],
+      "candidates": [
+        {
+          "id": "E2",
+          "ok": false,
+          "technical": false,
+          "pending_rs": 70,
+          "reason": "碰到 21 日均线或 50 日均线，但没有缩量收阳；RS 排名 58，需要 ≥ 70",
+          "entry": null,
+          "stop": null,
+          "pivot": null,
+          "blurb": "碰到均线，但量价没有确认",
+          "facts": [
+            {
+              "label": "回踩",
+              "pass": true,
+              "text": "最低价触及 21 日均线或 50 日均线"
+            },
+            {
+              "label": "确认",
+              "pass": false,
+              "text": "需要回踩段缩量，并且收阳、收在当天振幅上半部"
+            }
+          ]
+        }
+      ],
       "base": {
         "kind": "flat",
         "pivot": 274.869995,
@@ -600,12 +672,18 @@
       "risk_usd": 0,
       "rejected_by": [],
       "exits": [],
+      "add_signal": {
+        "id": "A1",
+        "shares_model": 6,
+        "shares": 6,
+        "detail": "浮盈已到 1R。规则允许加仓不超过原仓位的一半（6 股）。"
+      },
       "call": {
         "ticker": "AMZN",
         "action": "hold",
         "action_label": "持有",
         "block": "",
-        "line": "AMZN：没有新的离场条件。收盘 250.29，吊灯移动止损 248.77",
+        "line": "AMZN：没有新的离场条件。收盘 259.43，吊灯移动止损 248.45",
         "code": null,
         "name": "",
         "c_tag": null,
@@ -618,7 +696,7 @@
         ],
         "confirmation": [],
         "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 248.77 会变成卖出。",
+        "invalidate": "收盘跌破吊灯移动止损 248.45 会变成卖出。",
         "pending": [
           {
             "label": "突破失败",
@@ -627,42 +705,44 @@
           }
         ]
       },
-      "signals": [],
+      "signals": [
+        "A1"
+      ],
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "GOOGL",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 266.0,
-      "change_1d": 0.013063,
-      "change_5d": -0.05854,
-      "change_1m": -0.061733,
-      "sma20": 279.084207,
-      "sma50": 300.02135,
-      "sma200": 333.935235,
-      "ema10": 273.593079,
-      "ema21": 280.152597,
-      "dist_sma20": -0.046883,
-      "dist_ema10": -0.027753,
-      "dist_ema21": -0.050517,
-      "dist_sma50": -0.113396,
-      "dist_sma200": -0.203438,
-      "rsi14": 37.24059,
-      "atr14": 9.912936,
-      "atr_pct": 0.037267,
-      "rvol": 0.928171,
-      "vol_ratio_20": 0.898958,
-      "dollar_avg50": 10675422917.955656,
+      "price": 279.920013,
+      "change_1d": 0.052331,
+      "change_5d": 0.029193,
+      "change_1m": -0.000229,
+      "sma20": 278.969093,
+      "sma50": 298.615154,
+      "sma200": 333.823293,
+      "ema10": 274.74343,
+      "ema21": 280.131453,
+      "dist_sma20": 0.003409,
+      "dist_ema10": 0.018842,
+      "dist_ema21": -0.000755,
+      "dist_sma50": -0.062606,
+      "dist_sma200": -0.161472,
+      "rsi14": 47.794126,
+      "atr14": 10.266248,
+      "atr_pct": 0.036676,
+      "rvol": 0.960313,
+      "vol_ratio_20": 0.927262,
+      "dollar_avg50": 10729662006.408913,
       "rs_rank": 6,
-      "rs_raw": -0.06595,
-      "rs_3m": 0.837512,
-      "rs_6m": 0.775429,
-      "high_52w": 407.789148,
+      "rs_raw": -0.049042,
+      "rs_3m": 0.848861,
+      "rs_6m": 0.788939,
+      "high_52w": 407.78918,
       "low_52w": 259.0,
-      "dist_52w_high": -0.347702,
-      "dist_52w_low": 0.027027,
+      "dist_52w_high": -0.313567,
+      "dist_52w_low": 0.080772,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -673,7 +753,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-02-03",
-      "earnings_in_days": 35,
+      "earnings_in_days": 34,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -681,10 +761,10 @@
       "primary_id": null,
       "entry": null,
       "stop": null,
-      "pivot": 304.734912,
-      "c_score": 0,
+      "pivot": null,
+      "c_score": 1,
       "c_detail": {
-        "score": 0,
+        "score": 1,
         "items": [
           {
             "id": "rs_high",
@@ -701,8 +781,8 @@
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
-            "pass": false,
-            "text": "RSI 37.2，近 10 日最低 34.2，没有形成拐头"
+            "pass": true,
+            "text": "MACD 柱先连跌 3 根，最新一根转强"
           }
         ]
       },
@@ -710,12 +790,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 273.593079,
-        "ema21": 280.152597,
-        "sma50": 300.02135,
-        "sma200": 333.935235,
+        "ema10": 274.74343,
+        "ema21": 280.131453,
+        "sma50": 298.615154,
+        "sma200": 333.823293,
         "avwap_earn": null,
-        "chandelier": 271.206004
+        "chandelier": 270.554311
       },
       "flags": [
         "sector_lag",
@@ -725,12 +805,7 @@
         "环境为防守，不开新的多头"
       ],
       "candidates": [],
-      "base": {
-        "kind": "flat",
-        "pivot": 304.734912,
-        "base_low": 262.070007,
-        "length": 25
-      },
+      "base": null,
       "leader_pos": false,
       "leader_swing": false,
       "hi_vol": false,
@@ -751,24 +826,24 @@
       "risk_usd": 0,
       "rejected_by": [],
       "exits": [
-        "X3",
         "X6"
       ],
+      "add_signal": {
+        "id": "A1",
+        "shares_model": 4,
+        "shares": 4,
+        "detail": "浮盈已到 1R。规则允许加仓不超过原仓位的一半（4 股）。"
+      },
       "call": {
         "ticker": "GOOGL",
-        "action": "sell",
-        "action_label": "卖出",
+        "action": "trim",
+        "action_label": "减仓",
         "block": "",
-        "line": "GOOGL：收盘 266.00 跌破吊灯移动止损 271.21；连续 3 根跳空高开",
-        "code": "X3",
-        "name": "跌破吊灯移动止损、高潮止盈",
-        "c_tag": "X3+X6",
+        "line": "GOOGL：连续 3 根跳空高开",
+        "code": "X6",
+        "name": "高潮止盈",
+        "c_tag": "X6",
         "checks": [
-          {
-            "label": "跌破吊灯移动止损",
-            "pass": true,
-            "text": "收盘 266.00 跌破吊灯移动止损 271.21"
-          },
           {
             "label": "高潮止盈",
             "pass": true,
@@ -782,7 +857,7 @@
         ],
         "confirmation": [],
         "plan": {
-          "text": "卖出剩余仓位。",
+          "text": "减一部分，不是一次性清仓。",
           "entry": null,
           "stop": 145,
           "shares": 0,
@@ -790,47 +865,49 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 271.21 后，这条就不再成立。高潮条件消失后，止盈可以停在已经减掉的部分。",
+        "invalidate": "高潮条件消失后，止盈可以停在已经减掉的部分。",
         "pending": [
           "X2"
         ]
       },
-      "signals": [],
+      "signals": [
+        "A1"
+      ],
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "META",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 677.91,
-      "change_1d": 0.030697,
-      "change_5d": 0.04186,
-      "change_1m": 0.083042,
-      "sma20": 633.317125,
-      "sma50": 649.752817,
-      "sma200": 626.595488,
-      "ema10": 656.485176,
-      "ema21": 645.768574,
-      "dist_sma20": 0.070412,
-      "dist_ema10": 0.032636,
-      "dist_ema21": 0.049772,
-      "dist_sma50": 0.043335,
-      "dist_sma200": 0.081894,
-      "rsi14": 58.627105,
-      "atr14": 25.965573,
-      "atr_pct": 0.038302,
-      "rvol": 0.696948,
-      "vol_ratio_20": 0.862808,
-      "dollar_avg50": 12314180102.037806,
+      "price": 703.799988,
+      "change_1d": 0.038191,
+      "change_5d": 0.084698,
+      "change_1m": 0.138103,
+      "sma20": 637.711664,
+      "sma50": 649.413635,
+      "sma200": 626.786954,
+      "ema10": 665.087865,
+      "ema21": 651.044155,
+      "dist_sma20": 0.103634,
+      "dist_ema10": 0.058206,
+      "dist_ema21": 0.081033,
+      "dist_sma50": 0.083747,
+      "dist_sma200": 0.12287,
+      "rsi14": 63.483387,
+      "atr14": 26.580687,
+      "atr_pct": 0.037767,
+      "rvol": 0.888455,
+      "vol_ratio_20": 1.081134,
+      "dollar_avg50": 12362549393.094372,
       "rs_rank": 47,
-      "rs_raw": 0.013343,
-      "rs_3m": 1.087381,
-      "rs_6m": 1.266826,
+      "rs_raw": 0.029455,
+      "rs_3m": 1.121443,
+      "rs_6m": 1.264915,
       "high_52w": 779.224371,
       "low_52w": 518.971651,
-      "dist_52w_high": -0.13002,
-      "dist_52w_low": 0.306256,
+      "dist_52w_high": -0.096794,
+      "dist_52w_low": 0.356143,
       "above_sma50": true,
       "above_sma200": true,
       "stage2": false,
@@ -841,7 +918,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-27",
-      "earnings_in_days": 30,
+      "earnings_in_days": 29,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -870,7 +947,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 48.8，落在 40–50，且 58.6 高于前一日 54.2"
+            "text": "相对强弱指数 近 10 日最低 48.8，落在 40–50，且 63.5 高于前一日 58.6"
           }
         ]
       },
@@ -878,12 +955,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 656.485176,
-        "ema21": 645.768574,
-        "sma50": 649.752817,
-        "sma200": 626.595488,
+        "ema10": 665.087865,
+        "ema21": 651.044155,
+        "sma50": 649.413635,
+        "sma200": 626.786954,
         "avwap_earn": null,
-        "chandelier": 616.564878
+        "chandelier": 635.108074
       },
       "flags": [
         "sector_lag"
@@ -917,7 +994,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "META：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 677.91，在 50 日均线之上，相对强度排名 47",
+        "line": "META：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 703.80，在 50 日均线之上，相对强度排名 47",
         "code": null,
         "name": "",
         "c_tag": "C1:1",
@@ -939,7 +1016,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 48.8，落在 40–50，且 58.6 高于前一日 54.2"
+            "text": "相对强弱指数 近 10 日最低 48.8，落在 40–50，且 63.5 高于前一日 58.6"
           }
         ],
         "plan": null,
@@ -950,38 +1027,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "TSLA",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 363.56,
-      "change_1d": -0.007155,
-      "change_5d": 0.04166,
-      "change_1m": -0.042608,
-      "sma20": 381.180501,
-      "sma50": 381.2752,
-      "sma200": 379.284449,
-      "ema10": 368.899735,
-      "ema21": 376.278993,
-      "dist_sma20": -0.046226,
-      "dist_ema10": -0.014475,
-      "dist_ema21": -0.033802,
-      "dist_sma50": -0.046463,
-      "dist_sma200": -0.041458,
-      "rsi14": 44.498069,
-      "atr14": 18.484317,
-      "atr_pct": 0.050843,
-      "rvol": 0.748464,
-      "vol_ratio_20": 0.752756,
-      "dollar_avg50": 13765332647.737637,
+      "price": 376.029999,
+      "change_1d": 0.0343,
+      "change_5d": 0.08095,
+      "change_1m": -0.010734,
+      "sma20": 380.796001,
+      "sma50": 381.2396,
+      "sma200": 379.134899,
+      "ema10": 370.196146,
+      "ema21": 376.256357,
+      "dist_sma20": -0.012516,
+      "dist_ema10": 0.015759,
+      "dist_ema21": -0.000602,
+      "dist_sma50": -0.013665,
+      "dist_sma200": -0.008189,
+      "rsi14": 49.413759,
+      "atr14": 18.420565,
+      "atr_pct": 0.048987,
+      "rvol": 0.711005,
+      "vol_ratio_20": 0.716154,
+      "dollar_avg50": 13767106703.636568,
       "rs_rank": 11,
-      "rs_raw": -0.051005,
-      "rs_3m": 1.084862,
-      "rs_6m": 0.971319,
+      "rs_raw": -0.039294,
+      "rs_3m": 1.093362,
+      "rs_6m": 0.972545,
       "high_52w": 498.829987,
       "low_52w": 297.380005,
-      "dist_52w_high": -0.271175,
-      "dist_52w_low": 0.222544,
+      "dist_52w_high": -0.246176,
+      "dist_52w_low": 0.264476,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -992,7 +1069,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-27",
-      "earnings_in_days": 30,
+      "earnings_in_days": 29,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -1021,7 +1098,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 44.5，近 10 日最低 38.1，没有形成拐头"
+            "text": "相对强弱指数 49.4，近 10 日最低 38.1，没有形成拐头"
           }
         ]
       },
@@ -1029,15 +1106,14 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 368.899735,
-        "ema21": 376.278993,
-        "sma50": 381.2752,
-        "sma200": 379.284449,
+        "ema10": 370.196146,
+        "ema21": 376.256357,
+        "sma50": 381.2396,
+        "sma200": 379.134899,
         "avwap_earn": null,
-        "chandelier": 376.63903
+        "chandelier": 376.688217
       },
       "flags": [
-        "hi_vol",
         "sector_lag",
         "weekly_below"
       ],
@@ -1048,7 +1124,7 @@
       "base": null,
       "leader_pos": false,
       "leader_swing": false,
-      "hi_vol": true,
+      "hi_vol": false,
       "leverage": 1.0,
       "signal_source": null,
       "max_hold": null,
@@ -1070,7 +1146,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "TSLA：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 363.56，在 200 日均线之下，相对强度排名 11",
+        "line": "TSLA：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 376.03，在 200 日均线之下，相对强度排名 11",
         "code": null,
         "name": "",
         "c_tag": "C1:0",
@@ -1092,7 +1168,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 44.5，近 10 日最低 38.1，没有形成拐头"
+            "text": "相对强弱指数 49.4，近 10 日最低 38.1，没有形成拐头"
           }
         ],
         "plan": null,
@@ -1103,49 +1179,49 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "AVGO",
       "theme": "tech",
       "theme_name": "大型科技 / 平台",
-      "price": 360.68,
-      "change_1d": 0.030661,
-      "change_5d": 0.140058,
-      "change_1m": 0.081824,
-      "sma20": 328.577994,
-      "sma50": 333.905998,
-      "sma200": 366.84635,
-      "ema10": 339.007428,
-      "ema21": 333.644475,
-      "dist_sma20": 0.0977,
-      "dist_ema10": 0.063929,
-      "dist_ema21": 0.081031,
-      "dist_sma50": 0.080184,
-      "dist_sma200": -0.016809,
-      "rsi14": 60.133548,
-      "atr14": 18.617669,
-      "atr_pct": 0.051618,
-      "rvol": 1.262634,
-      "vol_ratio_20": 1.085786,
-      "dollar_avg50": 9518187101.574814,
-      "rs_rank": 58,
-      "rs_raw": 0.028783,
-      "rs_3m": 1.136905,
-      "rs_6m": 0.975471,
+      "price": 389.049988,
+      "change_1d": 0.078657,
+      "change_5d": 0.205758,
+      "change_1m": 0.138905,
+      "sma20": 330.327994,
+      "sma50": 334.156797,
+      "sma200": 367.212652,
+      "ema10": 348.106074,
+      "ema21": 338.681339,
+      "dist_sma20": 0.177769,
+      "dist_ema10": 0.117619,
+      "dist_ema21": 0.14872,
+      "dist_sma50": 0.164274,
+      "dist_sma200": 0.059468,
+      "rsi14": 67.050047,
+      "atr14": 19.356409,
+      "atr_pct": 0.049753,
+      "rvol": 1.406237,
+      "vol_ratio_20": 1.200304,
+      "dollar_avg50": 9712984681.231464,
+      "rs_rank": 68,
+      "rs_raw": 0.055651,
+      "rs_3m": 1.154385,
+      "rs_6m": 0.982991,
       "high_52w": 493.319509,
       "low_52w": 278.0,
-      "dist_52w_high": -0.268871,
-      "dist_52w_low": 0.29741,
+      "dist_52w_high": -0.211363,
+      "dist_52w_low": 0.39946,
       "above_sma50": true,
-      "above_sma200": false,
+      "above_sma200": true,
       "stage2": false,
       "weekly_ok": false,
       "flat_market": false,
       "sector_rs_ok": false,
       "liquid": true,
-      "extended": false,
+      "extended": true,
       "earnings_blk": false,
       "earnings_date": "2027-03-03",
-      "earnings_in_days": 55,
+      "earnings_in_days": 54,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -1154,9 +1230,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "c_score": 1,
+      "c_score": 2,
       "c_detail": {
-        "score": 1,
+        "score": 2,
         "items": [
           {
             "id": "rs_high",
@@ -1167,41 +1243,42 @@
           {
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
-            "pass": false,
-            "text": "1.15，门槛 1.2"
+            "pass": true,
+            "text": "1.24，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 44.0，落在 40–50，且 60.1 高于前一日 57.0"
+            "text": "相对强弱指数 近 10 日最低 44.0，落在 40–50，且 67.1 高于前一日 60.1"
           }
         ]
       },
-      "size_mult": 0.5,
+      "size_mult": 1.0,
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 339.007428,
-        "ema21": 333.644475,
-        "sma50": 333.905998,
-        "sma200": 366.84635,
+        "ema10": 348.106074,
+        "ema21": 338.681339,
+        "sma50": 334.156797,
+        "sma200": 367.212652,
         "avwap_earn": null,
-        "chandelier": 315.487309
+        "chandelier": 334.362433
       },
       "flags": [
-        "hi_vol",
+        "extended",
         "sector_lag",
         "weekly_below"
       ],
       "blockers": [
+        "价格相对 21 日 EMA 或 50 日 SMA 过度延伸",
         "环境为防守，不开新的多头"
       ],
       "candidates": [],
       "base": null,
       "leader_pos": false,
       "leader_swing": false,
-      "hi_vol": true,
+      "hi_vol": false,
       "leverage": 1.0,
       "signal_source": null,
       "max_hold": null,
@@ -1223,10 +1300,10 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "AVGO：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 360.68，在 200 日均线之下，相对强度排名 58",
+        "line": "AVGO：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 389.05，在 50 日均线之上，相对强度排名 68",
         "code": null,
         "name": "",
-        "c_tag": "C1:1",
+        "c_tag": "C1:2",
         "checks": [],
         "confirmation": [
           {
@@ -1238,14 +1315,14 @@
           {
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
-            "pass": false,
-            "text": "1.15，门槛 1.2"
+            "pass": true,
+            "text": "1.24，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 44.0，落在 40–50，且 60.1 高于前一日 57.0"
+            "text": "相对强弱指数 近 10 日最低 44.0，落在 40–50，且 67.1 高于前一日 60.1"
           }
         ],
         "plan": null,
@@ -1256,49 +1333,49 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "JPM",
       "theme": "fin",
       "theme_name": "金融",
-      "price": 292.01,
-      "change_1d": 0.005509,
-      "change_5d": -0.066136,
-      "change_1m": -0.136601,
-      "sma20": 313.009498,
-      "sma50": 327.590198,
-      "sma200": 323.705246,
-      "ema10": 303.554097,
-      "ema21": 312.676894,
-      "dist_sma20": -0.067089,
-      "dist_ema10": -0.03803,
-      "dist_ema21": -0.066097,
-      "dist_sma50": -0.108612,
-      "dist_sma200": -0.097914,
-      "rsi14": 26.003434,
-      "atr14": 7.390549,
-      "atr_pct": 0.025309,
-      "rvol": 1.458157,
-      "vol_ratio_20": 1.322928,
-      "dollar_avg50": 2452166288.254331,
+      "price": 300.899994,
+      "change_1d": 0.030444,
+      "change_5d": -0.00752,
+      "change_1m": -0.088071,
+      "sma20": 311.848999,
+      "sma50": 327.016599,
+      "sma200": 323.734458,
+      "ema10": 303.071535,
+      "ema21": 311.606267,
+      "dist_sma20": -0.03511,
+      "dist_ema10": -0.007165,
+      "dist_ema21": -0.034358,
+      "dist_sma50": -0.079863,
+      "dist_sma200": -0.070535,
+      "rsi14": 37.180423,
+      "atr14": 7.545101,
+      "atr_pct": 0.025075,
+      "rvol": 1.202919,
+      "vol_ratio_20": 1.082152,
+      "dollar_avg50": 2461036780.345807,
       "rs_rank": 16,
-      "rs_raw": -0.039894,
-      "rs_3m": 0.918047,
-      "rs_6m": 0.936192,
+      "rs_raw": -0.027698,
+      "rs_3m": 0.915988,
+      "rs_6m": 0.967469,
       "high_52w": 364.68062,
-      "low_52w": 275.061343,
-      "dist_52w_high": -0.199272,
-      "dist_52w_low": 0.061618,
+      "low_52w": 275.061373,
+      "dist_52w_high": -0.174894,
+      "dist_52w_low": 0.093938,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
       "weekly_ok": false,
       "flat_market": false,
-      "sector_rs_ok": true,
+      "sector_rs_ok": false,
       "liquid": true,
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-14",
-      "earnings_in_days": 21,
+      "earnings_in_days": 20,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -1307,9 +1384,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "c_score": 1,
+      "c_score": 0,
       "c_detail": {
-        "score": 1,
+        "score": 0,
         "items": [
           {
             "id": "rs_high",
@@ -1321,13 +1398,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.55，门槛 1.2"
+            "text": "0.65，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
-            "pass": true,
-            "text": "MACD 柱先连跌 3 根，最新一根转强"
+            "pass": false,
+            "text": "RSI 37.2，近 10 日最低 23.7，没有形成拐头"
           }
         ]
       },
@@ -1335,14 +1412,15 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 303.554097,
-        "ema21": 312.676894,
-        "sma50": 327.590198,
-        "sma200": 323.705246,
+        "ema10": 303.071535,
+        "ema21": 311.606267,
+        "sma50": 327.016599,
+        "sma200": 323.734458,
         "avwap_earn": null,
-        "chandelier": 324.486129
+        "chandelier": 314.554803
       },
       "flags": [
+        "sector_lag",
         "weekly_below"
       ],
       "blockers": [
@@ -1370,12 +1448,18 @@
       "exits": [
         "X3"
       ],
+      "add_signal": {
+        "id": "A1",
+        "shares_model": 7,
+        "shares": 7,
+        "detail": "浮盈已到 1R。规则允许加仓不超过原仓位的一半（7 股）。"
+      },
       "call": {
         "ticker": "JPM",
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "JPM：收盘 292.01 跌破吊灯移动止损 324.49",
+        "line": "JPM：收盘 300.90 跌破吊灯移动止损 314.55",
         "code": "X3",
         "name": "跌破吊灯移动止损",
         "c_tag": "X3",
@@ -1383,7 +1467,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 292.01 跌破吊灯移动止损 324.49"
+            "text": "收盘 300.90 跌破吊灯移动止损 314.55"
           },
           {
             "label": "突破失败",
@@ -1401,47 +1485,49 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 324.49 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 314.55 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
       },
-      "signals": [],
+      "signals": [
+        "A1"
+      ],
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "UNH",
       "theme": "health",
       "theme_name": "医疗",
-      "price": 338.88,
-      "change_1d": 0.003316,
-      "change_5d": -0.057829,
-      "change_1m": -0.172213,
-      "sma20": 347.156253,
-      "sma50": 378.1718,
-      "sma200": 369.554033,
-      "ema10": 346.713261,
-      "ema21": 355.038497,
-      "dist_sma20": -0.02384,
-      "dist_ema10": -0.022593,
-      "dist_ema21": -0.045512,
-      "dist_sma50": -0.103899,
-      "dist_sma200": -0.083003,
-      "rsi14": 35.611211,
-      "atr14": 11.674681,
-      "atr_pct": 0.034451,
-      "rvol": 1.039836,
-      "vol_ratio_20": 0.856469,
-      "dollar_avg50": 2541239153.701847,
-      "rs_rank": 37,
-      "rs_raw": 0.003229,
-      "rs_3m": 0.993298,
-      "rs_6m": 0.909601,
+      "price": 349.160004,
+      "change_1d": 0.030335,
+      "change_5d": 0.009075,
+      "change_1m": -0.098206,
+      "sma20": 347.230829,
+      "sma50": 377.683571,
+      "sma200": 369.877505,
+      "ema10": 347.158124,
+      "ema21": 354.504088,
+      "dist_sma20": 0.005556,
+      "dist_ema10": 0.005766,
+      "dist_ema21": -0.015075,
+      "dist_sma50": -0.075522,
+      "dist_sma200": -0.056012,
+      "rsi14": 43.876181,
+      "atr14": 11.710306,
+      "atr_pct": 0.033539,
+      "rvol": 0.836876,
+      "vol_ratio_20": 0.741491,
+      "dollar_avg50": 2539361885.231537,
+      "rs_rank": 42,
+      "rs_raw": 0.018822,
+      "rs_3m": 0.987539,
+      "rs_6m": 0.913396,
       "high_52w": 455.855849,
-      "low_52w": 251.33827,
-      "dist_52w_high": -0.256607,
-      "dist_52w_low": 0.348302,
+      "low_52w": 251.338285,
+      "dist_52w_high": -0.234056,
+      "dist_52w_low": 0.389203,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -1452,7 +1538,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-12",
-      "earnings_in_days": 19,
+      "earnings_in_days": 18,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -1461,9 +1547,9 @@
       "entry": null,
       "stop": null,
       "pivot": null,
-      "c_score": 0,
+      "c_score": 1,
       "c_detail": {
-        "score": 0,
+        "score": 1,
         "items": [
           {
             "id": "rs_high",
@@ -1475,13 +1561,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.75，门槛 1.2"
+            "text": "0.78，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
-            "pass": false,
-            "text": "RSI 35.6，近 10 日最低 34.6，没有形成拐头"
+            "pass": true,
+            "text": "MACD 柱先连跌 3 根，最新一根转强"
           }
         ]
       },
@@ -1489,12 +1575,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 346.713261,
-        "ema21": 355.038497,
-        "sma50": 378.1718,
-        "sma200": 369.554033,
+        "ema10": 347.158124,
+        "ema21": 354.504088,
+        "sma50": 377.683571,
+        "sma200": 369.877505,
         "avwap_earn": null,
-        "chandelier": 376.889838
+        "chandelier": 361.747014
       },
       "flags": [
         "weekly_below"
@@ -1530,7 +1616,7 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "UNH：最低价碰到止损 460.00；收盘 338.88 跌破吊灯移动止损 376.89",
+        "line": "UNH：最低价碰到止损 460.00；收盘 349.16 跌破吊灯移动止损 361.75",
         "code": "X1",
         "name": "固定止损、跌破吊灯移动止损",
         "c_tag": "X1+X3",
@@ -1543,7 +1629,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 338.88 跌破吊灯移动止损 376.89"
+            "text": "收盘 349.16 跌破吊灯移动止损 361.75"
           },
           {
             "label": "突破失败",
@@ -1561,7 +1647,7 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 376.89 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 361.75 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
@@ -1570,38 +1656,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "XOM",
       "theme": "energy",
       "theme_name": "能源",
-      "price": 146.9,
-      "change_1d": 0.001841,
-      "change_5d": -0.100484,
-      "change_1m": -0.119674,
-      "sma20": 158.486998,
-      "sma50": 167.161998,
-      "sma200": 155.816302,
-      "ema10": 154.72618,
-      "ema21": 158.747775,
-      "dist_sma20": -0.07311,
-      "dist_ema10": -0.050581,
-      "dist_ema21": -0.074633,
-      "dist_sma50": -0.121212,
-      "dist_sma200": -0.057223,
-      "rsi14": 25.783426,
-      "atr14": 3.644582,
-      "atr_pct": 0.02481,
-      "rvol": 1.477488,
-      "vol_ratio_20": 1.412004,
-      "dollar_avg50": 2287154267.515733,
+      "price": 150.130005,
+      "change_1d": 0.021988,
+      "change_5d": -0.067573,
+      "change_1m": -0.102147,
+      "sma20": 157.964498,
+      "sma50": 166.904178,
+      "sma200": 155.832326,
+      "ema10": 153.890511,
+      "ema21": 157.964341,
+      "dist_sma20": -0.049597,
+      "dist_ema10": -0.024436,
+      "dist_ema21": -0.049596,
+      "dist_sma50": -0.100502,
+      "dist_sma200": -0.036593,
+      "rsi14": 33.628506,
+      "atr14": 3.633852,
+      "atr_pct": 0.024205,
+      "rvol": 0.934143,
+      "vol_ratio_20": 0.913499,
+      "dollar_avg50": 2295247711.988568,
       "rs_rank": 73,
-      "rs_raw": 0.044943,
-      "rs_3m": 0.989384,
-      "rs_6m": 1.119534,
+      "rs_raw": 0.061513,
+      "rs_3m": 0.978455,
+      "rs_6m": 1.142882,
       "high_52w": 187.31766,
-      "low_52w": 111.651328,
-      "dist_52w_high": -0.215771,
-      "dist_52w_low": 0.315703,
+      "low_52w": 112.196872,
+      "dist_52w_high": -0.198527,
+      "dist_52w_low": 0.338094,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -1612,7 +1698,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-29",
-      "earnings_in_days": 32,
+      "earnings_in_days": 31,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -1621,9 +1707,9 @@
       "entry": null,
       "stop": null,
       "pivot": 166.029999,
-      "c_score": 0,
+      "c_score": 1,
       "c_detail": {
-        "score": 0,
+        "score": 1,
         "items": [
           {
             "id": "rs_high",
@@ -1640,8 +1726,8 @@
           {
             "id": "momentum",
             "label": "动量拐头（RSI 或 MACD，合计最多 1 分）",
-            "pass": false,
-            "text": "RSI 25.8，近 10 日最低 25.1，没有形成拐头"
+            "pass": true,
+            "text": "MACD 柱先连跌 3 根，最新一根转强"
           }
         ]
       },
@@ -1649,12 +1735,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 154.72618,
-        "ema21": 158.747775,
-        "sma50": 167.161998,
-        "sma200": 155.816302,
+        "ema10": 153.890511,
+        "ema21": 157.964341,
+        "sma50": 166.904178,
+        "sma200": 155.832326,
         "avwap_earn": null,
-        "chandelier": 159.08436
+        "chandelier": 158.335369
       },
       "flags": [
         "sector_lag",
@@ -1690,12 +1776,18 @@
       "exits": [
         "X3"
       ],
+      "add_signal": {
+        "id": "A1",
+        "shares_model": 10,
+        "shares": 10,
+        "detail": "浮盈已到 1R。规则允许加仓不超过原仓位的一半（10 股）。"
+      },
       "call": {
         "ticker": "XOM",
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "XOM：收盘 146.90 跌破吊灯移动止损 159.08",
+        "line": "XOM：收盘 150.13 跌破吊灯移动止损 158.34",
         "code": "X3",
         "name": "跌破吊灯移动止损",
         "c_tag": "X3",
@@ -1703,7 +1795,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 146.90 跌破吊灯移动止损 159.08"
+            "text": "收盘 150.13 跌破吊灯移动止损 158.34"
           },
           {
             "label": "突破失败",
@@ -1721,47 +1813,49 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 159.08 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 158.34 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
       },
-      "signals": [],
+      "signals": [
+        "A1"
+      ],
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "JNJ",
       "theme": "health",
       "theme_name": "医疗",
-      "price": 253.5,
-      "change_1d": -0.008487,
-      "change_5d": -0.049066,
-      "change_1m": -0.09834,
-      "sma20": 266.229462,
-      "sma50": 266.567328,
-      "sma200": 250.447267,
-      "ema10": 260.891966,
-      "ema21": 264.830976,
-      "dist_sma20": -0.047814,
-      "dist_ema10": -0.028333,
-      "dist_ema21": -0.042786,
-      "dist_sma50": -0.049021,
-      "dist_sma200": 0.012189,
-      "rsi14": 34.921415,
-      "atr14": 6.25799,
-      "atr_pct": 0.024686,
-      "rvol": 1.334761,
-      "vol_ratio_20": 1.269663,
-      "dollar_avg50": 2126348953.372598,
-      "rs_rank": 63,
-      "rs_raw": 0.030317,
-      "rs_3m": 1.030238,
-      "rs_6m": 1.157672,
+      "price": 252.919998,
+      "change_1d": -0.002288,
+      "change_5d": -0.016603,
+      "change_1m": -0.087975,
+      "sma20": 265.308119,
+      "sma50": 266.482376,
+      "sma200": 250.504385,
+      "ema10": 259.442517,
+      "ema21": 263.748159,
+      "dist_sma20": -0.046693,
+      "dist_ema10": -0.025141,
+      "dist_ema21": -0.041055,
+      "dist_sma50": -0.050894,
+      "dist_sma200": 0.009643,
+      "rsi14": 34.428367,
+      "atr14": 6.067419,
+      "atr_pct": 0.023989,
+      "rvol": 0.995635,
+      "vol_ratio_20": 0.951677,
+      "dollar_avg50": 2140863707.903966,
+      "rs_rank": 53,
+      "rs_raw": 0.035776,
+      "rs_3m": 0.99715,
+      "rs_6m": 1.158462,
       "high_52w": 288.809785,
       "low_52w": 196.74851,
-      "dist_52w_high": -0.12226,
-      "dist_52w_low": 0.288447,
+      "dist_52w_high": -0.124268,
+      "dist_52w_low": 0.285499,
       "above_sma50": false,
       "above_sma200": true,
       "stage2": false,
@@ -1772,7 +1866,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-26",
-      "earnings_in_days": 29,
+      "earnings_in_days": 28,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -1801,7 +1895,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 34.9，近 10 日最低 34.9，没有形成拐头"
+            "text": "相对强弱指数 34.4，近 10 日最低 34.4，没有形成拐头"
           }
         ]
       },
@@ -1809,12 +1903,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 260.891966,
-        "ema21": 264.830976,
-        "sma50": 266.567328,
-        "sma200": 250.447267,
+        "ema10": 259.442517,
+        "ema21": 263.748159,
+        "sma50": 266.482376,
+        "sma200": 250.504385,
         "avwap_earn": null,
-        "chandelier": 269.927358
+        "chandelier": 261.808432
       },
       "flags": [
         "flat_market",
@@ -1828,7 +1922,7 @@
       "base": {
         "kind": "flat",
         "pivot": 288.809785,
-        "base_low": 253.520004,
+        "base_low": 251.339996,
         "length": 25
       },
       "leader_pos": false,
@@ -1853,7 +1947,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "JNJ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 253.50，没有站上 50 日均线，相对强度排名 63",
+        "line": "JNJ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 252.92，没有站上 50 日均线，相对强度排名 53",
         "code": null,
         "name": "",
         "c_tag": "C1:0",
@@ -1875,7 +1969,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 34.9，近 10 日最低 34.9，没有形成拐头"
+            "text": "相对强弱指数 34.4，近 10 日最低 34.4，没有形成拐头"
           }
         ],
         "plan": null,
@@ -1886,49 +1980,49 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "V",
       "theme": "fin",
       "theme_name": "金融",
-      "price": 418.96,
-      "change_1d": 0.004556,
-      "change_5d": -0.047212,
-      "change_1m": -0.017587,
-      "sma20": 424.148499,
-      "sma50": 414.697178,
-      "sma200": 357.242601,
-      "ema10": 426.243,
-      "ema21": 424.566335,
-      "dist_sma20": -0.012233,
-      "dist_ema10": -0.017086,
-      "dist_ema21": -0.013205,
-      "dist_sma50": 0.010279,
-      "dist_sma200": 0.17276,
-      "rsi14": 46.964444,
-      "atr14": 8.413369,
-      "atr_pct": 0.020082,
-      "rvol": 1.107026,
-      "vol_ratio_20": 1.110384,
-      "dollar_avg50": 2827397370.874612,
-      "rs_rank": 84,
-      "rs_raw": 0.072401,
-      "rs_3m": 1.239861,
-      "rs_6m": 1.347924,
+      "price": 423.640015,
+      "change_1d": 0.011171,
+      "change_5d": -0.015958,
+      "change_1m": 0.016484,
+      "sma20": 424.569499,
+      "sma50": 415.741728,
+      "sma200": 357.767679,
+      "ema10": 425.769729,
+      "ema21": 424.482124,
+      "dist_sma20": -0.002189,
+      "dist_ema10": -0.005002,
+      "dist_ema21": -0.001984,
+      "dist_sma50": 0.018998,
+      "dist_sma200": 0.18412,
+      "rsi14": 50.870602,
+      "atr14": 8.375463,
+      "atr_pct": 0.01977,
+      "rvol": 0.880581,
+      "vol_ratio_20": 0.894572,
+      "dollar_avg50": 2845472277.986326,
+      "rs_rank": 89,
+      "rs_raw": 0.079346,
+      "rs_3m": 1.220605,
+      "rs_6m": 1.345918,
       "high_52w": 441.48999,
-      "low_52w": 292.197295,
-      "dist_52w_high": -0.051032,
-      "dist_52w_low": 0.433826,
+      "low_52w": 292.197325,
+      "dist_52w_high": -0.040431,
+      "dist_52w_low": 0.449842,
       "above_sma50": true,
       "above_sma200": true,
       "stage2": true,
       "weekly_ok": true,
       "flat_market": false,
-      "sector_rs_ok": true,
+      "sector_rs_ok": false,
       "liquid": true,
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-26",
-      "earnings_in_days": 29,
+      "earnings_in_days": 28,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -1957,7 +2051,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 45.3，落在 40–50，且 47.0 高于前一日 45.3"
+            "text": "相对强弱指数 近 10 日最低 45.3，落在 40–50，且 50.9 高于前一日 47.0"
           }
         ]
       },
@@ -1965,14 +2059,16 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 426.243,
-        "ema21": 424.566335,
-        "sma50": 414.697178,
-        "sma200": 357.242601,
+        "ema10": 425.769729,
+        "ema21": 424.482124,
+        "sma50": 415.741728,
+        "sma200": 357.767679,
         "avwap_earn": null,
-        "chandelier": 416.507106
+        "chandelier": 416.567767
       },
-      "flags": [],
+      "flags": [
+        "sector_lag"
+      ],
       "blockers": [
         "环境为防守，不开新的多头"
       ],
@@ -2007,7 +2103,7 @@
         "base_low": 400.73999,
         "length": 25
       },
-      "leader_pos": true,
+      "leader_pos": false,
       "leader_swing": false,
       "hi_vol": false,
       "leverage": 1.0,
@@ -2029,7 +2125,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "V：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 418.96，在 50 日均线之上，相对强度排名 84",
+        "line": "V：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 423.64，在 50 日均线之上，相对强度排名 89",
         "code": null,
         "name": "",
         "c_tag": "C1:1",
@@ -2051,7 +2147,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 45.3，落在 40–50，且 47.0 高于前一日 45.3"
+            "text": "相对强弱指数 近 10 日最低 45.3，落在 40–50，且 50.9 高于前一日 47.0"
           }
         ],
         "plan": null,
@@ -2062,49 +2158,49 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "MA",
       "theme": "fin",
       "theme_name": "金融",
-      "price": 642.64,
-      "change_1d": 0.004313,
-      "change_5d": -0.050333,
-      "change_1m": -0.028819,
-      "sma20": 656.505004,
-      "sma50": 640.120144,
-      "sma200": 554.981192,
-      "ema10": 656.680083,
-      "ema21": 655.693576,
-      "dist_sma20": -0.021119,
-      "dist_ema10": -0.02138,
-      "dist_ema21": -0.019908,
-      "dist_sma50": 0.003937,
-      "dist_sma200": 0.157949,
-      "rsi14": 44.307007,
-      "atr14": 13.202633,
-      "atr_pct": 0.020544,
-      "rvol": 1.190521,
-      "vol_ratio_20": 1.273458,
-      "dollar_avg50": 1966385362.212466,
+      "price": 645.77002,
+      "change_1d": 0.004871,
+      "change_5d": -0.026487,
+      "change_1m": 6.2e-05,
+      "sma20": 656.625006,
+      "sma50": 641.651602,
+      "sma200": 555.608239,
+      "ema10": 654.696438,
+      "ema21": 654.791436,
+      "dist_sma20": -0.016531,
+      "dist_ema10": -0.013634,
+      "dist_ema21": -0.013778,
+      "dist_sma50": 0.006418,
+      "dist_sma200": 0.162276,
+      "rsi14": 46.198882,
+      "atr14": 12.950208,
+      "atr_pct": 0.020054,
+      "rvol": 1.056245,
+      "vol_ratio_20": 1.123244,
+      "dollar_avg50": 1987540978.690254,
       "rs_rank": 78,
-      "rs_raw": 0.059073,
-      "rs_3m": 1.243178,
-      "rs_6m": 1.384881,
+      "rs_raw": 0.062472,
+      "rs_3m": 1.211902,
+      "rs_6m": 1.370036,
       "high_52w": 682.159973,
       "low_52w": 463.040638,
-      "dist_52w_high": -0.057934,
-      "dist_52w_low": 0.38787,
+      "dist_52w_high": -0.053345,
+      "dist_52w_low": 0.394629,
       "above_sma50": true,
       "above_sma200": true,
       "stage2": true,
       "weekly_ok": true,
       "flat_market": false,
-      "sector_rs_ok": true,
+      "sector_rs_ok": false,
       "liquid": true,
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-28",
-      "earnings_in_days": 31,
+      "earnings_in_days": 30,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -2127,13 +2223,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": true,
-            "text": "1.42，门槛 1.2"
+            "text": "1.50，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 42.7，落在 40–50，且 44.3 高于前一日 42.7"
+            "text": "相对强弱指数 近 10 日最低 42.7，落在 40–50，且 46.2 高于前一日 44.3"
           }
         ]
       },
@@ -2141,14 +2237,16 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 656.680083,
-        "ema21": 655.693576,
-        "sma50": 640.120144,
-        "sma200": 554.981192,
+        "ema10": 654.696438,
+        "ema21": 654.791436,
+        "sma50": 641.651602,
+        "sma200": 555.608239,
         "avwap_earn": null,
-        "chandelier": 642.887039
+        "chandelier": 643.353646
       },
-      "flags": [],
+      "flags": [
+        "sector_lag"
+      ],
       "blockers": [
         "环境为防守，不开新的多头"
       ],
@@ -2173,39 +2271,6 @@
               "label": "确认",
               "pass": false,
               "text": "需要回踩段缩量，并且收阳、收在当天振幅上半部"
-            }
-          ]
-        },
-        {
-          "id": "E3",
-          "ok": false,
-          "technical": true,
-          "pending_rs": null,
-          "reason": "环境为防守，不开新的多头",
-          "entry": 642.64,
-          "stop": 622.83605,
-          "pivot": 656.680083,
-          "blurb": "收盘高于前收，成交量盖过近期下跌日，并贴近均线",
-          "facts": [
-            {
-              "label": "收盘上涨",
-              "pass": true,
-              "text": "收盘 642.64，前收 639.88"
-            },
-            {
-              "label": "量能",
-              "pass": true,
-              "text": "今日量 3662591，近 10 日下跌日最大量 3301500"
-            },
-            {
-              "label": "贴近均线",
-              "pass": true,
-              "text": "距 50 日均线 0.4%"
-            },
-            {
-              "label": "偏离",
-              "pass": true,
-              "text": "高出 50 日均线 0.19 倍 平均真实波幅，上限 2"
             }
           ]
         }
@@ -2237,33 +2302,12 @@
         "ticker": "MA",
         "action": "watch",
         "action_label": "观望",
-        "block": "环境为防守，不开新的多头",
-        "line": "MA：收盘高于前收，成交量盖过近期下跌日，并贴近均线，相对强度排名 78，买入确认分 2/3",
-        "code": "E3",
-        "name": "口袋支点",
+        "block": "",
+        "line": "MA：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 645.77，在 50 日均线之上，相对强度排名 78",
+        "code": null,
+        "name": "",
         "c_tag": "C1:2",
-        "checks": [
-          {
-            "label": "收盘上涨",
-            "pass": true,
-            "text": "收盘 642.64，前收 639.88"
-          },
-          {
-            "label": "量能",
-            "pass": true,
-            "text": "今日量 3662591，近 10 日下跌日最大量 3301500"
-          },
-          {
-            "label": "贴近均线",
-            "pass": true,
-            "text": "距 50 日均线 0.4%"
-          },
-          {
-            "label": "偏离",
-            "pass": true,
-            "text": "高出 50 日均线 0.19 倍 平均真实波幅，上限 2"
-          }
-        ],
+        "checks": [],
         "confirmation": [
           {
             "id": "rs_high",
@@ -2275,63 +2319,55 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": true,
-            "text": "1.42，门槛 1.2"
+            "text": "1.50，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": true,
-            "text": "相对强弱指数 近 10 日最低 42.7，落在 40–50，且 44.3 高于前一日 42.7"
+            "text": "相对强弱指数 近 10 日最低 42.7，落在 40–50，且 46.2 高于前一日 44.3"
           }
         ],
-        "plan": {
-          "entry": null,
-          "stop": null,
-          "shares": 0,
-          "shares_model": 0,
-          "risk_usd": 0,
-          "risk_model": 0.0,
-          "text": "入场 —，止损 —。公式 0 股，模型风险 $0。规则没有放行，建议股数是 0。"
-        },
-        "invalidate": "收盘跌破 10 日均线 656.68，或跌破止损 622.84，口袋支点失效。",
+        "plan": null,
+        "invalidate": "出现突破、回踩、口袋支点、财报跳空或挤压买点，且组合限额允许时，才从观望改成买入候选。",
         "pending": []
       },
       "signals": [],
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "COST",
       "theme": "consumer",
       "theme_name": "消费",
-      "price": 1013.51,
-      "change_1d": 0.00168,
-      "change_5d": -0.06265,
-      "change_1m": -0.06443,
-      "sma20": 1071.75856,
-      "sma50": 1022.844952,
-      "sma200": 958.860187,
-      "ema10": 1050.60847,
-      "ema21": 1056.161643,
-      "dist_sma20": -0.054349,
-      "dist_ema10": -0.035311,
-      "dist_ema21": -0.040384,
-      "dist_sma50": -0.009126,
-      "dist_sma200": 0.056995,
-      "rsi14": 36.777512,
-      "atr14": 19.527376,
-      "atr_pct": 0.019267,
-      "rvol": 1.006071,
-      "vol_ratio_20": 0.968075,
-      "dollar_avg50": 2470980564.812619,
-      "rs_rank": 89,
-      "rs_raw": 0.077801,
-      "rs_3m": 1.275601,
-      "rs_6m": 1.146294,
+      "price": 1019.700012,
+      "change_1d": 0.006107,
+      "change_5d": -0.04372,
+      "change_1m": -0.055612,
+      "sma20": 1069.410797,
+      "sma50": 1024.935934,
+      "sma200": 959.084593,
+      "ema10": 1044.988752,
+      "ema21": 1052.84695,
+      "dist_sma20": -0.046484,
+      "dist_ema10": -0.0242,
+      "dist_ema21": -0.031483,
+      "dist_sma50": -0.005109,
+      "dist_sma200": 0.063201,
+      "rsi14": 39.384659,
+      "atr14": 19.015061,
+      "atr_pct": 0.018648,
+      "rvol": 0.798893,
+      "vol_ratio_20": 0.774421,
+      "dollar_avg50": 2477844563.819659,
+      "rs_rank": 94,
+      "rs_raw": 0.079959,
+      "rs_3m": 1.242045,
+      "rs_6m": 1.144798,
       "high_52w": 1118.449951,
-      "low_52w": 816.182474,
-      "dist_52w_high": -0.093826,
-      "dist_52w_low": 0.241769,
+      "low_52w": 818.832007,
+      "dist_52w_high": -0.088292,
+      "dist_52w_low": 0.24531,
       "above_sma50": false,
       "above_sma200": true,
       "stage2": false,
@@ -2342,7 +2378,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-03-04",
-      "earnings_in_days": 56,
+      "earnings_in_days": 55,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -2351,9 +2387,9 @@
       "entry": null,
       "stop": null,
       "pivot": 1086.589966,
-      "c_score": 0,
+      "c_score": 1,
       "c_detail": {
-        "score": 0,
+        "score": 1,
         "items": [
           {
             "id": "rs_high",
@@ -2370,8 +2406,8 @@
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": false,
-            "text": "相对强弱指数 36.8，近 10 日最低 36.1，没有形成拐头"
+            "pass": true,
+            "text": "指数平滑异同 柱先连跌 3 根，最新一根转强"
           }
         ]
       },
@@ -2379,12 +2415,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 1050.60847,
-        "ema21": 1056.161643,
-        "sma50": 1022.844952,
-        "sma200": 958.860187,
+        "ema10": 1044.988752,
+        "ema21": 1052.84695,
+        "sma50": 1024.935934,
+        "sma200": 959.084593,
         "avwap_earn": null,
-        "chandelier": 1061.695636
+        "chandelier": 1062.590612
       },
       "flags": [],
       "blockers": [
@@ -2394,8 +2430,8 @@
       "base": {
         "kind": "cup_handle",
         "pivot": 1086.589966,
-        "base_low": 857.701949,
-        "length": 146
+        "base_low": 857.70189,
+        "length": 147
       },
       "leader_pos": false,
       "leader_swing": false,
@@ -2419,10 +2455,10 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "COST：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1013.51，没有站上 50 日均线，相对强度排名 89",
+        "line": "COST：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1019.70，没有站上 50 日均线，相对强度排名 94",
         "code": null,
         "name": "",
-        "c_tag": "C1:0",
+        "c_tag": "C1:1",
         "checks": [],
         "confirmation": [
           {
@@ -2440,8 +2476,8 @@
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": false,
-            "text": "相对强弱指数 36.8，近 10 日最低 36.1，没有形成拐头"
+            "pass": true,
+            "text": "指数平滑异同 柱先连跌 3 根，最新一根转强"
           }
         ],
         "plan": null,
@@ -2452,38 +2488,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "LLY",
       "theme": "health",
       "theme_name": "医疗",
-      "price": 1331.11,
-      "change_1d": -0.012149,
-      "change_5d": -0.054401,
-      "change_1m": -0.07024,
-      "sma20": 1384.08548,
-      "sma50": 1344.302993,
-      "sma200": 1145.745801,
-      "ema10": 1372.838729,
-      "ema21": 1378.360597,
-      "dist_sma20": -0.038275,
-      "dist_ema10": -0.030396,
-      "dist_ema21": -0.03428,
-      "dist_sma50": -0.009814,
-      "dist_sma200": 0.161785,
-      "rsi14": 40.83964,
-      "atr14": 36.437478,
-      "atr_pct": 0.027374,
-      "rvol": 1.096845,
-      "vol_ratio_20": 1.050954,
-      "dollar_avg50": 3937699996.214543,
+      "price": 1325.0,
+      "change_1d": -0.00459,
+      "change_5d": -0.032833,
+      "change_1m": -0.063968,
+      "sma20": 1381.19798,
+      "sma50": 1347.057412,
+      "sma200": 1147.374805,
+      "ema10": 1364.140776,
+      "ema21": 1373.509633,
+      "dist_sma20": -0.040688,
+      "dist_ema10": -0.028693,
+      "dist_ema21": -0.035318,
+      "dist_sma50": -0.016375,
+      "dist_sma200": 0.15481,
+      "rsi14": 39.790141,
+      "atr14": 34.993371,
+      "atr_pct": 0.02641,
+      "rvol": 0.96482,
+      "vol_ratio_20": 0.928652,
+      "dollar_avg50": 3957698863.09668,
       "rs_rank": 99,
-      "rs_raw": 0.085964,
-      "rs_3m": 1.263686,
-      "rs_6m": 1.271028,
+      "rs_raw": 0.084677,
+      "rs_3m": 1.218721,
+      "rs_6m": 1.252609,
       "high_52w": 1475.25,
       "low_52w": 846.805844,
-      "dist_52w_high": -0.097705,
-      "dist_52w_low": 0.571919,
+      "dist_52w_high": -0.101847,
+      "dist_52w_low": 0.564703,
       "above_sma50": false,
       "above_sma200": true,
       "stage2": false,
@@ -2494,7 +2530,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-02-03",
-      "earnings_in_days": 35,
+      "earnings_in_days": 34,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -2523,7 +2559,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 40.8，近 10 日最低 40.8，没有形成拐头"
+            "text": "相对强弱指数 39.8，近 10 日最低 39.8，没有形成拐头"
           }
         ]
       },
@@ -2531,12 +2567,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 1372.838729,
-        "ema21": 1378.360597,
-        "sma50": 1344.302993,
-        "sma200": 1145.745801,
+        "ema10": 1364.140776,
+        "ema21": 1373.509633,
+        "sma50": 1347.057412,
+        "sma200": 1147.374805,
         "avwap_earn": null,
-        "chandelier": 1361.664843
+        "chandelier": 1340.626
       },
       "flags": [],
       "blockers": [
@@ -2546,7 +2582,7 @@
       "base": {
         "kind": "flat",
         "pivot": 1475.25,
-        "base_low": 1341.459961,
+        "base_low": 1320.0,
         "length": 25
       },
       "leader_pos": false,
@@ -2571,7 +2607,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "LLY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1331.11，没有站上 50 日均线，相对强度排名 99",
+        "line": "LLY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 1325.00，没有站上 50 日均线，相对强度排名 99",
         "code": null,
         "name": "",
         "c_tag": "C1:0",
@@ -2593,7 +2629,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 40.8，近 10 日最低 40.8，没有形成拐头"
+            "text": "相对强弱指数 39.8，近 10 日最低 39.8，没有形成拐头"
           }
         ],
         "plan": null,
@@ -2604,38 +2640,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "HD",
       "theme": "consumer",
       "theme_name": "消费",
-      "price": 328.54,
-      "change_1d": -0.005449,
-      "change_5d": -0.062974,
-      "change_1m": -0.048366,
-      "sma20": 346.655079,
-      "sma50": 332.050567,
-      "sma200": 324.546278,
-      "ema10": 341.608148,
-      "ema21": 343.165584,
-      "dist_sma20": -0.052257,
-      "dist_ema10": -0.038255,
-      "dist_ema21": -0.04262,
-      "dist_sma50": -0.010572,
-      "dist_sma200": 0.012306,
-      "rsi14": 37.413523,
-      "atr14": 8.043564,
-      "atr_pct": 0.024483,
-      "rvol": 1.541804,
-      "vol_ratio_20": 1.564971,
-      "dollar_avg50": 1629323337.078442,
-      "rs_rank": 42,
-      "rs_raw": 0.009429,
-      "rs_3m": 1.194578,
-      "rs_6m": 1.077305,
-      "high_52w": 386.635848,
+      "price": 330.109985,
+      "change_1d": 0.004779,
+      "change_5d": -0.043575,
+      "change_1m": -0.019844,
+      "sma20": 346.388968,
+      "sma50": 332.97474,
+      "sma200": 324.402305,
+      "ema10": 339.517574,
+      "ema21": 341.978712,
+      "dist_sma20": -0.046996,
+      "dist_ema10": -0.027709,
+      "dist_ema21": -0.034706,
+      "dist_sma50": -0.008604,
+      "dist_sma200": 0.017594,
+      "rsi14": 39.216506,
+      "atr14": 7.967926,
+      "atr_pct": 0.024137,
+      "rvol": 0.797451,
+      "vol_ratio_20": 0.816496,
+      "dollar_avg50": 1624079475.279072,
+      "rs_rank": 37,
+      "rs_raw": 0.016469,
+      "rs_3m": 1.173222,
+      "rs_6m": 1.037206,
+      "high_52w": 386.635879,
       "low_52w": 275.337761,
-      "dist_52w_high": -0.15026,
-      "dist_52w_low": 0.193225,
+      "dist_52w_high": -0.146199,
+      "dist_52w_low": 0.198927,
       "above_sma50": false,
       "above_sma200": true,
       "stage2": false,
@@ -2646,7 +2682,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-02-23",
-      "earnings_in_days": 49,
+      "earnings_in_days": 48,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -2669,13 +2705,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": true,
-            "text": "1.22，门槛 1.2"
+            "text": "1.33，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 37.4，近 10 日最低 37.4，没有形成拐头"
+            "text": "相对强弱指数 39.2，近 10 日最低 37.4，没有形成拐头"
           }
         ]
       },
@@ -2683,12 +2719,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 341.608148,
-        "ema21": 343.165584,
-        "sma50": 332.050567,
-        "sma200": 324.546278,
+        "ema10": 339.517574,
+        "ema21": 341.978712,
+        "sma50": 332.97474,
+        "sma200": 324.402305,
         "avwap_earn": null,
-        "chandelier": 338.946679
+        "chandelier": 339.103908
       },
       "flags": [],
       "blockers": [
@@ -2698,7 +2734,7 @@
       "base": {
         "kind": "flat",
         "pivot": 363.359985,
-        "base_low": 328.150134,
+        "base_low": 325.589996,
         "length": 25
       },
       "leader_pos": false,
@@ -2723,7 +2759,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "HD：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 328.54，没有站上 50 日均线，相对强度排名 42",
+        "line": "HD：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 330.11，没有站上 50 日均线，相对强度排名 37",
         "code": null,
         "name": "",
         "c_tag": "C1:1",
@@ -2739,13 +2775,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": true,
-            "text": "1.22，门槛 1.2"
+            "text": "1.33，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 37.4，近 10 日最低 37.4，没有形成拐头"
+            "text": "相对强弱指数 39.2，近 10 日最低 37.4，没有形成拐头"
           }
         ],
         "plan": null,
@@ -2756,38 +2792,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "PG",
       "theme": "consumer",
       "theme_name": "消费",
-      "price": 172.78,
-      "change_1d": 0.00547,
-      "change_5d": -0.021243,
-      "change_1m": -0.001387,
-      "sma20": 173.025501,
-      "sma50": 165.795066,
-      "sma200": 149.813308,
-      "ema10": 173.457438,
-      "ema21": 172.189913,
-      "dist_sma20": -0.001419,
-      "dist_ema10": -0.003905,
-      "dist_ema21": 0.003427,
-      "dist_sma50": 0.04213,
-      "dist_sma200": 0.153302,
-      "rsi14": 55.68044,
-      "atr14": 2.7835,
-      "atr_pct": 0.01611,
-      "rvol": 1.474478,
-      "vol_ratio_20": 1.592734,
-      "dollar_avg50": 1606220224.86466,
-      "rs_rank": 94,
-      "rs_raw": 0.079369,
-      "rs_3m": 1.288062,
-      "rs_6m": 1.232471,
+      "price": 171.899994,
+      "change_1d": -0.005093,
+      "change_5d": -0.010534,
+      "change_1m": 0.001048,
+      "sma20": 173.106001,
+      "sma50": 166.296108,
+      "sma200": 149.898173,
+      "ema10": 173.174266,
+      "ema21": 172.163557,
+      "dist_sma20": -0.006967,
+      "dist_ema10": -0.007358,
+      "dist_ema21": -0.001531,
+      "dist_sma50": 0.033698,
+      "dist_sma200": 0.146778,
+      "rsi14": 52.693878,
+      "atr14": 2.74593,
+      "atr_pct": 0.015974,
+      "rvol": 0.836054,
+      "vol_ratio_20": 0.907593,
+      "dollar_avg50": 1608589315.333492,
+      "rs_rank": 84,
+      "rs_raw": 0.079081,
+      "rs_3m": 1.251973,
+      "rs_6m": 1.200771,
       "high_52w": 178.240005,
       "low_52w": 133.73818,
-      "dist_52w_high": -0.030633,
-      "dist_52w_low": 0.291927,
+      "dist_52w_high": -0.03557,
+      "dist_52w_low": 0.285347,
       "above_sma50": true,
       "above_sma200": true,
       "stage2": false,
@@ -2798,7 +2834,7 @@
       "extended": false,
       "earnings_blk": false,
       "earnings_date": "2027-01-22",
-      "earnings_in_days": 27,
+      "earnings_in_days": 26,
       "earnings_confirmed": false,
       "earnings_note": null,
       "earnings_source": "yfinance",
@@ -2827,7 +2863,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 55.7，近 10 日最低 53.0，没有形成拐头"
+            "text": "相对强弱指数 52.7，近 10 日最低 52.7，没有形成拐头"
           }
         ]
       },
@@ -2835,37 +2871,18 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 173.457438,
-        "ema21": 172.189913,
-        "sma50": 165.795066,
-        "sma200": 149.813308,
+        "ema10": 173.174266,
+        "ema21": 172.163557,
+        "sma50": 166.296108,
+        "sma200": 149.898173,
         "avwap_earn": null,
-        "chandelier": 169.782601
+        "chandelier": 169.859063
       },
       "flags": [],
       "blockers": [
         "环境为防守，不开新的多头"
       ],
-      "candidates": [
-        {
-          "id": "E3",
-          "ok": false,
-          "technical": false,
-          "pending_rs": null,
-          "reason": "离 50 日均线超过 2 倍 ATR",
-          "entry": null,
-          "stop": null,
-          "pivot": null,
-          "blurb": "量能像口袋支点，但离 50 日均线太远",
-          "facts": [
-            {
-              "label": "偏离",
-              "pass": false,
-              "text": "收盘高出 50 日均线超过 2 倍 ATR"
-            }
-          ]
-        }
-      ],
+      "candidates": [],
       "base": {
         "kind": "vcp",
         "pivot": 174.559998,
@@ -2873,7 +2890,7 @@
         "length": 6
       },
       "leader_pos": false,
-      "leader_swing": true,
+      "leader_swing": false,
       "hi_vol": false,
       "leverage": 1.0,
       "signal_source": null,
@@ -2894,7 +2911,7 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "PG：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 172.78，在 50 日均线之上，相对强度排名 94",
+        "line": "PG：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 171.90，在 50 日均线之上，相对强度排名 84",
         "code": null,
         "name": "",
         "c_tag": "C1:1",
@@ -2916,7 +2933,7 @@
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
             "pass": false,
-            "text": "相对强弱指数 55.7，近 10 日最低 53.0，没有形成拐头"
+            "text": "相对强弱指数 52.7，近 10 日最低 52.7，没有形成拐头"
           }
         ],
         "plan": null,
@@ -2927,38 +2944,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "SPY",
       "theme": "broad",
       "theme_name": "宽基",
-      "price": 696.15,
-      "change_1d": 0.011008,
-      "change_5d": -0.039462,
-      "change_1m": -0.059193,
-      "sma20": 718.062499,
-      "sma50": 744.090794,
-      "sma200": 733.467645,
-      "ema10": 708.39128,
-      "ema21": 719.565858,
-      "dist_sma20": -0.030516,
-      "dist_ema10": -0.01728,
-      "dist_ema21": -0.032542,
-      "dist_sma50": -0.064429,
-      "dist_sma200": -0.050878,
-      "rsi14": 36.124847,
-      "atr14": 12.922343,
-      "atr_pct": 0.018563,
-      "rvol": 1.233959,
-      "vol_ratio_20": 1.054012,
-      "dollar_avg50": 38292657212.09815,
+      "price": 719.140015,
+      "change_1d": 0.033024,
+      "change_5d": 0.022232,
+      "change_1m": -0.018158,
+      "sma20": 717.5095,
+      "sma50": 742.929196,
+      "sma200": 733.664245,
+      "ema10": 710.345599,
+      "ema21": 719.527147,
+      "dist_sma20": 0.002272,
+      "dist_ema10": 0.01238,
+      "dist_ema21": -0.000538,
+      "dist_sma50": -0.032021,
+      "dist_sma200": -0.019797,
+      "rsi14": 47.994312,
+      "atr14": 13.649399,
+      "atr_pct": 0.01898,
+      "rvol": 1.411161,
+      "vol_ratio_20": 1.202689,
+      "dollar_avg50": 38894058837.90589,
       "rs_rank": 27,
-      "rs_raw": -0.008013,
+      "rs_raw": 0.004678,
       "rs_3m": 1.0,
       "rs_6m": 1.0,
       "high_52w": 781.619995,
       "low_52w": 626.108285,
-      "dist_52w_high": -0.10935,
-      "dist_52w_low": 0.111868,
+      "dist_52w_high": -0.079937,
+      "dist_52w_low": 0.148587,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -2978,9 +2995,9 @@
       "entry": null,
       "stop": null,
       "pivot": 763.039978,
-      "c_score": 2,
+      "c_score": 1,
       "c_detail": {
-        "score": 2,
+        "score": 1,
         "items": [
           {
             "id": "rs_high",
@@ -2992,26 +3009,26 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.39，门槛 1.2"
+            "text": "0.46，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "指数平滑异同 柱先连跌 3 根，最新一根转强"
+            "pass": false,
+            "text": "相对强弱指数 48.0，近 10 日最低 31.3，没有形成拐头"
           }
         ]
       },
-      "size_mult": 1.0,
+      "size_mult": 0.5,
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 708.39128,
-        "ema21": 719.565858,
-        "sma50": 744.090794,
-        "sma200": 733.467645,
+        "ema10": 710.345599,
+        "ema21": 719.527147,
+        "sma50": 742.929196,
+        "sma200": 733.664245,
         "avwap_earn": null,
-        "chandelier": 712.721362
+        "chandelier": 702.757467
       },
       "flags": [
         "weekly_below"
@@ -3034,11 +3051,13 @@
       "max_hold": null,
       "held": false,
       "x6": true,
-      "x8": false,
+      "x8": true,
       "x6_why": [
         "连续 3 根跳空高开"
       ],
-      "x8_why": [],
+      "x8_why": [
+        "相对强度处在近 63 日低点，20 日涨跌 -1.5%"
+      ],
       "gate_open": false,
       "shares_model": 0,
       "risk_usd_model": 0.0,
@@ -3050,10 +3069,10 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "SPY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 696.15，在 200 日均线之下，相对强度排名 27",
+        "line": "SPY：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 719.14，在 200 日均线之下，相对强度排名 27",
         "code": null,
         "name": "",
-        "c_tag": "C1:2",
+        "c_tag": "C1:1",
         "checks": [],
         "confirmation": [
           {
@@ -3066,13 +3085,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.39，门槛 1.2"
+            "text": "0.46，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "指数平滑异同 柱先连跌 3 根，最新一根转强"
+            "pass": false,
+            "text": "相对强弱指数 48.0，近 10 日最低 31.3，没有形成拐头"
           }
         ],
         "plan": null,
@@ -3083,38 +3102,38 @@
       "r_targets": null
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "ticker": "QQQ",
       "theme": "broad",
       "theme_name": "宽基",
-      "price": 638.94,
-      "change_1d": 0.019807,
-      "change_5d": -0.022564,
-      "change_1m": -0.034469,
-      "sma20": 646.302997,
-      "sma50": 681.3334,
-      "sma200": 685.701964,
-      "ema10": 641.617248,
-      "ema21": 650.829404,
-      "dist_sma20": -0.011392,
-      "dist_ema10": -0.004173,
-      "dist_ema21": -0.018268,
-      "dist_sma50": -0.062221,
-      "dist_sma200": -0.068196,
-      "rsi14": 44.117471,
-      "atr14": 17.196573,
-      "atr_pct": 0.026914,
-      "rvol": 0.966439,
-      "vol_ratio_20": 0.878546,
-      "dollar_avg50": 33773015623.88661,
+      "price": 667.390015,
+      "change_1d": 0.044527,
+      "change_5d": 0.054995,
+      "change_1m": 0.015892,
+      "sma20": 646.696997,
+      "sma50": 679.5266,
+      "sma200": 685.99553,
+      "ema10": 646.303206,
+      "ema21": 652.334914,
+      "dist_sma20": 0.031998,
+      "dist_ema10": 0.032627,
+      "dist_ema21": 0.023079,
+      "dist_sma50": -0.01786,
+      "dist_sma200": -0.027122,
+      "rsi14": 53.302504,
+      "atr14": 18.021103,
+      "atr_pct": 0.027002,
+      "rvol": 1.140681,
+      "vol_ratio_20": 1.03768,
+      "dollar_avg50": 34176376199.833145,
       "rs_rank": 32,
-      "rs_raw": -0.006131,
-      "rs_3m": 0.974897,
-      "rs_6m": 0.938519,
+      "rs_raw": 0.00967,
+      "rs_3m": 0.980823,
+      "rs_6m": 0.935389,
       "high_52w": 762.859985,
       "low_52w": 554.412345,
-      "dist_52w_high": -0.162441,
-      "dist_52w_low": 0.152464,
+      "dist_52w_high": -0.125147,
+      "dist_52w_low": 0.203779,
       "above_sma50": false,
       "above_sma200": false,
       "stage2": false,
@@ -3134,9 +3153,9 @@
       "entry": null,
       "stop": null,
       "pivot": 695.570007,
-      "c_score": 1,
+      "c_score": 0,
       "c_detail": {
-        "score": 1,
+        "score": 0,
         "items": [
           {
             "id": "rs_high",
@@ -3148,13 +3167,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.50，门槛 1.2"
+            "text": "0.55，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "指数平滑异同 柱先连跌 3 根，最新一根转强"
+            "pass": false,
+            "text": "相对强弱指数 53.3，近 10 日最低 39.3，没有形成拐头"
           }
         ]
       },
@@ -3162,12 +3181,12 @@
       "horizon": null,
       "initial_fraction": null,
       "levels": {
-        "ema10": 641.617248,
-        "ema21": 650.829404,
-        "sma50": 681.3334,
-        "sma200": 685.701964,
+        "ema10": 646.303206,
+        "ema21": 652.334914,
+        "sma50": 679.5266,
+        "sma200": 685.99553,
         "avwap_earn": null,
-        "chandelier": 625.974809
+        "chandelier": 624.351864
       },
       "flags": [
         "weekly_below",
@@ -3207,10 +3226,10 @@
         "action": "watch",
         "action_label": "观望",
         "block": "",
-        "line": "QQQ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 638.94，在 200 日均线之下，相对强度排名 32",
+        "line": "QQQ：没有突破、回踩、口袋支点、财报跳空或挤压买点。收盘 667.39，在 200 日均线之下，相对强度排名 32",
         "code": null,
         "name": "",
-        "c_tag": "C1:1",
+        "c_tag": "C1:0",
         "checks": [],
         "confirmation": [
           {
@@ -3223,13 +3242,13 @@
             "id": "udvol",
             "label": "放量上涨量 / 放量下跌量",
             "pass": false,
-            "text": "0.50，门槛 1.2"
+            "text": "0.55，门槛 1.2"
           },
           {
             "id": "momentum",
             "label": "动量拐头（相对强弱指数 或 指数平滑异同，合计最多 1 分）",
-            "pass": true,
-            "text": "指数平滑异同 柱先连跌 3 根，最新一根转强"
+            "pass": false,
+            "text": "相对强弱指数 53.3，近 10 日最低 39.3，没有形成拐头"
           }
         ],
         "plan": null,

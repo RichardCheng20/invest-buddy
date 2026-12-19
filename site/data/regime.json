@@ -4,12 +4,12 @@
   "regime": "RED",
   "distribution_count": 9,
   "distribution_penalty": true,
-  "vix": 20.379999,
-  "vix3m": 22.01,
-  "vix_ratio": 0.925943,
-  "vix_lock": true,
-  "breadth_above_50": 0.3,
-  "breadth_above_200": 0.55,
+  "vix": 17.389999,
+  "vix3m": 20.290001,
+  "vix_ratio": 0.857072,
+  "vix_lock": false,
+  "breadth_above_50": 0.4,
+  "breadth_above_200": 0.65,
   "breadth_n": 20,
   "risk_mult": 0.0,
   "exposure_cap": 0.35,
@@ -20,12 +20,6 @@
       "level": "primary",
       "title": "派发日达到 5 个",
       "detail": "SPY 或 QQQ 在最近 25 个交易日有 9 个派发日"
-    },
-    {
-      "id": "R3",
-      "level": "primary",
-      "title": "VIX 倒挂锁定未解除",
-      "detail": "比值已回到 1 以下，但还没有连续 2 个收盘低于 0.95"
     },
     {
       "id": "IDX",

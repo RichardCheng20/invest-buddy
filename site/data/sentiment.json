@@ -1,13 +1,13 @@
 {
-  "vix": 17.389999,
-  "vix3m": 20.290001,
-  "vix_ratio": 0.857072,
+  "vix": 17.0,
+  "vix3m": 19.889999,
+  "vix_ratio": 0.854701,
   "vix_lock": false,
-  "breadth_above_50": 0.4,
+  "breadth_above_50": 0.45,
   "breadth_above_200": 0.65,
   "breadth_n": 20,
   "breadth_note": "宽度用观察列表（含持仓）计算，不是标普 500 全成分。只作近似。",
-  "distribution_count": 9,
+  "distribution_count": 8,
   "distribution_lookback": 25,
   "distribution_penalty": 5,
   "sectors": [
@@ -16,204 +16,204 @@
       "name": "科技",
       "group": "sector",
       "kind": "price",
-      "price": 168.270004,
-      "change_1d": 0.01686,
-      "change_5d": 0.07817,
-      "change_1m": 0.027227,
-      "sma50": 171.3466,
-      "sma200": 172.929459,
+      "price": 168.589996,
+      "change_1d": 0.003428,
+      "change_5d": 0.102206,
+      "change_1m": 0.050761,
+      "sma50": 170.48817,
+      "sma200": 172.826381,
       "above_50": false,
       "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 1.031195,
-      "rs_3m": 0.918331
+      "date": "2026-12-21",
+      "rs_1m": 1.024996,
+      "rs_3m": 0.906601
     },
     {
       "symbol": "XLF",
       "name": "金融",
       "group": "sector",
       "kind": "price",
-      "price": 54.91,
-      "change_1d": 0.012166,
-      "change_5d": 0.011048,
-      "change_1m": -0.026764,
-      "sma50": 56.1798,
-      "sma200": 54.138206,
+      "price": 54.950001,
+      "change_1d": 0.004626,
+      "change_5d": 0.028028,
+      "change_1m": -0.007485,
+      "sma50": 55.970521,
+      "sma200": 53.954124,
       "above_50": false,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 0.976996,
-      "rs_3m": 1.044558
+      "date": "2026-12-21",
+      "rs_1m": 0.968178,
+      "rs_3m": 1.060845
     },
     {
       "symbol": "XLE",
       "name": "能源",
       "group": "sector",
       "kind": "price",
-      "price": 60.049999,
-      "change_1d": 0.023173,
-      "change_5d": 0.020911,
-      "change_1m": -0.020232,
-      "sma50": 63.8232,
-      "sma200": 59.890137,
+      "price": 60.549999,
+      "change_1d": 0.015054,
+      "change_5d": 0.045882,
+      "change_1m": 0.001051,
+      "sma50": 63.318219,
+      "sma200": 59.520433,
       "above_50": false,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 0.983553,
-      "rs_3m": 1.02236
+      "date": "2026-12-21",
+      "rs_1m": 0.976505,
+      "rs_3m": 1.039755
     },
     {
       "symbol": "XLV",
       "name": "医疗",
       "group": "sector",
       "kind": "price",
-      "price": 178.039993,
-      "change_1d": 0.00135,
-      "change_5d": -0.007913,
-      "change_1m": -0.017277,
-      "sma50": 181.397801,
-      "sma200": 162.504585,
+      "price": 178.059998,
+      "change_1d": 0.004139,
+      "change_5d": 0.002113,
+      "change_1m": 0.007421,
+      "sma50": 180.829038,
+      "sma200": 161.992064,
       "above_50": false,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 0.98652,
-      "rs_3m": 1.120207
+      "date": "2026-12-21",
+      "rs_1m": 0.982718,
+      "rs_3m": 1.108972
     },
     {
       "symbol": "XLI",
       "name": "工业",
       "group": "sector",
       "kind": "price",
-      "price": 165.979996,
-      "change_1d": 0.0143,
-      "change_5d": 0.014982,
-      "change_1m": 0.008016,
-      "sma50": 166.4352,
-      "sma200": 171.890465,
-      "above_50": false,
+      "price": 166.75,
+      "change_1d": 0.007949,
+      "change_5d": 0.031757,
+      "change_1m": 0.036808,
+      "sma50": 165.849824,
+      "sma200": 171.319607,
+      "above_50": true,
       "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 1.011911,
-      "rs_3m": 1.038367
+      "date": "2026-12-21",
+      "rs_1m": 1.011385,
+      "rs_3m": 1.035459
     },
     {
       "symbol": "XLY",
       "name": "可选消费",
       "group": "sector",
       "kind": "price",
-      "price": 117.669998,
-      "change_1d": 0.020024,
-      "change_5d": 0.020821,
-      "change_1m": -0.012836,
-      "sma50": 116.7318,
-      "sma200": 115.156979,
+      "price": 117.540001,
+      "change_1d": 0.00121,
+      "change_5d": 0.020639,
+      "change_1m": 0.016675,
+      "sma50": 116.560989,
+      "sma200": 114.91114,
       "above_50": true,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 0.990978,
-      "rs_3m": 1.114936
+      "date": "2026-12-21",
+      "rs_1m": 0.991746,
+      "rs_3m": 1.105279
     },
     {
       "symbol": "XLP",
       "name": "必选消费",
       "group": "sector",
       "kind": "price",
-      "price": 89.139999,
-      "change_1d": 0.012724,
-      "change_5d": -0.001568,
-      "change_1m": -0.022373,
-      "sma50": 89.589,
-      "sma200": 84.64237,
+      "price": 87.260002,
+      "change_1d": -0.011207,
+      "change_5d": -0.010208,
+      "change_1m": -0.01913,
+      "sma50": 88.786789,
+      "sma200": 83.816039,
       "above_50": false,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 0.981403,
-      "rs_3m": 1.157113
+      "date": "2026-12-21",
+      "rs_1m": 0.956819,
+      "rs_3m": 1.122773
     },
     {
       "symbol": "XLB",
       "name": "材料",
       "group": "sector",
       "kind": "price",
-      "price": 48.959999,
-      "change_1d": 0.010109,
-      "change_5d": -0.018051,
-      "change_1m": -0.029727,
-      "sma50": 51.0982,
-      "sma200": 50.787074,
+      "price": 48.849998,
+      "change_1d": 0.005993,
+      "change_5d": 0.003124,
+      "change_1m": -0.003371,
+      "sma50": 50.676186,
+      "sma200": 50.371237,
       "above_50": false,
       "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 0.974022,
-      "rs_3m": 1.047347
+      "date": "2026-12-21",
+      "rs_1m": 0.972191,
+      "rs_3m": 1.027221
     },
     {
       "symbol": "XLRE",
       "name": "不动产",
       "group": "sector",
       "kind": "price",
-      "price": 44.299999,
-      "change_1d": 0.002036,
-      "change_5d": 0.016755,
-      "change_1m": 0.015589,
-      "sma50": 43.3648,
-      "sma200": 43.186381,
+      "price": 43.939999,
+      "change_1d": 0.001527,
+      "change_5d": 0.019009,
+      "change_1m": 0.034693,
+      "sma50": 43.001435,
+      "sma200": 42.782428,
       "above_50": true,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 1.019513,
-      "rs_3m": 1.106086
+      "date": "2026-12-21",
+      "rs_1m": 1.009322,
+      "rs_3m": 1.100156
     },
     {
       "symbol": "XLU",
       "name": "公用事业",
       "group": "sector",
       "kind": "price",
-      "price": 42.970001,
-      "change_1d": 0.005852,
-      "change_5d": 0.027745,
-      "change_1m": -0.013318,
-      "sma50": 43.0356,
-      "sma200": 43.724615,
-      "above_50": false,
+      "price": 42.84,
+      "change_1d": 0.005162,
+      "change_5d": 0.024717,
+      "change_1m": 0.004227,
+      "sma50": 42.720412,
+      "sma200": 43.355612,
+      "above_50": true,
       "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 0.990494,
-      "rs_3m": 1.123805
+      "date": "2026-12-21",
+      "rs_1m": 0.979603,
+      "rs_3m": 1.123057
     },
     {
       "symbol": "XLC",
       "name": "通信",
       "group": "sector",
       "kind": "price",
-      "price": 113.989998,
-      "change_1d": 0.025828,
-      "change_5d": 0.027122,
-      "change_1m": 0.079655,
-      "sma50": 107.407,
-      "sma200": 110.934079,
+      "price": 115.230003,
+      "change_1d": 0.014161,
+      "change_5d": 0.062051,
+      "change_1m": 0.124992,
+      "sma50": 107.163456,
+      "sma200": 110.571011,
       "above_50": true,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 1.083826,
-      "rs_3m": 1.056348
+      "date": "2026-12-21",
+      "rs_1m": 1.097407,
+      "rs_3m": 1.073099
     },
     {
       "symbol": "SMH",
       "name": "半导体",
       "group": "sector",
       "kind": "price",
-      "price": 470.609985,
-      "change_1d": 0.004976,
-      "change_5d": 0.102054,
-      "change_1m": 0.024089,
-      "sma50": 487.7398,
-      "sma200": 528.139901,
+      "price": 465.929993,
+      "change_1d": -0.007325,
+      "change_5d": 0.126019,
+      "change_1m": 0.043986,
+      "sma50": 483.736442,
+      "sma200": 527.17795,
       "above_50": false,
       "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 1.028045,
-      "rs_3m": 0.839626
+      "date": "2026-12-21",
+      "rs_1m": 1.018387,
+      "rs_3m": 0.810452
     }
   ],
   "sectors_top": [
@@ -222,110 +222,110 @@
       "name": "通信",
       "group": "sector",
       "kind": "price",
-      "price": 113.989998,
-      "change_1d": 0.025828,
-      "change_5d": 0.027122,
-      "change_1m": 0.079655,
-      "sma50": 107.407,
-      "sma200": 110.934079,
+      "price": 115.230003,
+      "change_1d": 0.014161,
+      "change_5d": 0.062051,
+      "change_1m": 0.124992,
+      "sma50": 107.163456,
+      "sma200": 110.571011,
       "above_50": true,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 1.083826,
-      "rs_3m": 1.056348
+      "date": "2026-12-21",
+      "rs_1m": 1.097407,
+      "rs_3m": 1.073099
     },
     {
       "symbol": "XLK",
       "name": "科技",
       "group": "sector",
       "kind": "price",
-      "price": 168.270004,
-      "change_1d": 0.01686,
-      "change_5d": 0.07817,
-      "change_1m": 0.027227,
-      "sma50": 171.3466,
-      "sma200": 172.929459,
+      "price": 168.589996,
+      "change_1d": 0.003428,
+      "change_5d": 0.102206,
+      "change_1m": 0.050761,
+      "sma50": 170.48817,
+      "sma200": 172.826381,
       "above_50": false,
       "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 1.031195,
-      "rs_3m": 0.918331
+      "date": "2026-12-21",
+      "rs_1m": 1.024996,
+      "rs_3m": 0.906601
     },
     {
       "symbol": "SMH",
       "name": "半导体",
       "group": "sector",
       "kind": "price",
-      "price": 470.609985,
-      "change_1d": 0.004976,
-      "change_5d": 0.102054,
-      "change_1m": 0.024089,
-      "sma50": 487.7398,
-      "sma200": 528.139901,
+      "price": 465.929993,
+      "change_1d": -0.007325,
+      "change_5d": 0.126019,
+      "change_1m": 0.043986,
+      "sma50": 483.736442,
+      "sma200": 527.17795,
       "above_50": false,
       "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 1.028045,
-      "rs_3m": 0.839626
+      "date": "2026-12-21",
+      "rs_1m": 1.018387,
+      "rs_3m": 0.810452
     }
   ],
   "sectors_bottom": [
     {
-      "symbol": "XLB",
-      "name": "材料",
+      "symbol": "XLP",
+      "name": "必选消费",
       "group": "sector",
       "kind": "price",
-      "price": 48.959999,
-      "change_1d": 0.010109,
-      "change_5d": -0.018051,
-      "change_1m": -0.029727,
-      "sma50": 51.0982,
-      "sma200": 50.787074,
+      "price": 87.260002,
+      "change_1d": -0.011207,
+      "change_5d": -0.010208,
+      "change_1m": -0.01913,
+      "sma50": 88.786789,
+      "sma200": 83.816039,
       "above_50": false,
-      "above_200": false,
-      "date": "2026-12-18",
-      "rs_1m": 0.974022,
-      "rs_3m": 1.047347
+      "above_200": true,
+      "date": "2026-12-21",
+      "rs_1m": 0.956819,
+      "rs_3m": 1.122773
     },
     {
       "symbol": "XLF",
       "name": "金融",
       "group": "sector",
       "kind": "price",
-      "price": 54.91,
-      "change_1d": 0.012166,
-      "change_5d": 0.011048,
-      "change_1m": -0.026764,
-      "sma50": 56.1798,
-      "sma200": 54.138206,
+      "price": 54.950001,
+      "change_1d": 0.004626,
+      "change_5d": 0.028028,
+      "change_1m": -0.007485,
+      "sma50": 55.970521,
+      "sma200": 53.954124,
       "above_50": false,
       "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 0.976996,
-      "rs_3m": 1.044558
+      "date": "2026-12-21",
+      "rs_1m": 0.968178,
+      "rs_3m": 1.060845
     },
     {
-      "symbol": "XLP",
-      "name": "必选消费",
+      "symbol": "XLB",
+      "name": "材料",
       "group": "sector",
       "kind": "price",
-      "price": 89.139999,
-      "change_1d": 0.012724,
-      "change_5d": -0.001568,
-      "change_1m": -0.022373,
-      "sma50": 89.589,
-      "sma200": 84.64237,
+      "price": 48.849998,
+      "change_1d": 0.005993,
+      "change_5d": 0.003124,
+      "change_1m": -0.003371,
+      "sma50": 50.676186,
+      "sma200": 50.371237,
       "above_50": false,
-      "above_200": true,
-      "date": "2026-12-18",
-      "rs_1m": 0.981403,
-      "rs_3m": 1.157113
+      "above_200": false,
+      "date": "2026-12-21",
+      "rs_1m": 0.972191,
+      "rs_3m": 1.027221
     }
   ],
   "fear_greed": {
-    "score": 46.4,
-    "rating": "neutral",
-    "rating_cn": "中性",
+    "score": 40.1,
+    "rating": "fear",
+    "rating_cn": "恐惧",
     "date": "2026-12-21",
     "previous_close": 38.6,
     "previous_1_week": 25.8,
@@ -529,27 +529,27 @@
       },
       {
         "date": "2026-10-25",
-        "score": 29.8
+        "score": 21.0
       },
       {
         "date": "2026-10-26",
-        "score": 32.9
+        "score": 31.2
       },
       {
         "date": "2026-10-27",
-        "score": 34.4
+        "score": 34.1
       },
       {
         "date": "2026-10-28",
-        "score": 30.8
+        "score": 30.3
       },
       {
         "date": "2026-10-29",
-        "score": 26.3
+        "score": 27.7
       },
       {
         "date": "2026-11-01",
-        "score": 19.4
+        "score": 19.5
       },
       {
         "date": "2026-11-02",
@@ -557,7 +557,7 @@
       },
       {
         "date": "2026-11-03",
-        "score": 34.2
+        "score": 34.3
       },
       {
         "date": "2026-11-04",
@@ -569,19 +569,19 @@
       },
       {
         "date": "2026-11-08",
-        "score": 31.5
+        "score": 31.6
       },
       {
         "date": "2026-11-09",
-        "score": 37.4
+        "score": 37.5
       },
       {
         "date": "2026-11-10",
-        "score": 35.9
+        "score": 36.0
       },
       {
         "date": "2026-11-11",
-        "score": 40.3
+        "score": 40.5
       },
       {
         "date": "2026-11-12",
@@ -597,11 +597,11 @@
       },
       {
         "date": "2026-11-17",
-        "score": 29.9
+        "score": 30.0
       },
       {
         "date": "2026-11-18",
-        "score": 15.9
+        "score": 16.0
       },
       {
         "date": "2026-11-19",
@@ -629,11 +629,11 @@
       },
       {
         "date": "2026-11-29",
-        "score": 30.0
+        "score": 30.1
       },
       {
         "date": "2026-11-30",
-        "score": 32.5
+        "score": 32.4
       },
       {
         "date": "2026-12-01",
@@ -641,7 +641,7 @@
       },
       {
         "date": "2026-12-02",
-        "score": 41.9
+        "score": 42.0
       },
       {
         "date": "2026-12-03",
@@ -649,7 +649,7 @@
       },
       {
         "date": "2026-12-06",
-        "score": 31.3
+        "score": 31.4
       },
       {
         "date": "2026-12-07",
@@ -661,11 +661,11 @@
       },
       {
         "date": "2026-12-09",
-        "score": 24.5
+        "score": 24.6
       },
       {
         "date": "2026-12-10",
-        "score": 27.8
+        "score": 27.9
       },
       {
         "date": "2026-12-13",
@@ -677,7 +677,7 @@
       },
       {
         "date": "2026-12-15",
-        "score": 28.2
+        "score": 28.3
       },
       {
         "date": "2026-12-16",
@@ -685,53 +685,53 @@
       },
       {
         "date": "2026-12-17",
-        "score": 46.4
+        "score": 44.5
       },
       {
         "date": "2026-12-20",
-        "score": 46.4
+        "score": 40.1
       },
       {
         "date": "2026-12-21",
-        "score": 46.4
+        "score": 40.1
       }
     ],
     "components": [
       {
         "id": "market_momentum_sp500",
         "name": "动量",
-        "score": 14.0,
+        "score": 15.6,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": 7301.33,
-        "raw_label": "标普 7,301"
+        "raw": 7349.16,
+        "raw_label": "标普 7,349"
       },
       {
         "id": "stock_price_strength",
         "name": "新高/新低",
-        "score": 41.8,
+        "score": 42.8,
         "rating": "fear",
         "rating_cn": "恐惧",
-        "raw": -5.77,
-        "raw_label": "原始值 -5.77"
+        "raw": -5.67,
+        "raw_label": "原始值 -5.67"
       },
       {
         "id": "stock_price_breadth",
         "name": "涨跌宽度",
-        "score": 41.8,
-        "rating": "fear",
-        "rating_cn": "恐惧",
-        "raw": 423.94,
-        "raw_label": "原始值 423.94"
+        "score": 45.2,
+        "rating": "neutral",
+        "rating_cn": "中性",
+        "raw": 462.55,
+        "raw_label": "原始值 462.55"
       },
       {
         "id": "put_call_options",
         "name": "看跌/看涨",
-        "score": 83.4,
-        "rating": "extreme greed",
-        "rating_cn": "极度贪婪",
-        "raw": 0.73,
-        "raw_label": "0.73"
+        "score": 43.6,
+        "rating": "fear",
+        "rating_cn": "恐惧",
+        "raw": 0.8,
+        "raw_label": "0.80"
       },
       {
         "id": "market_volatility_vix_50",
@@ -740,25 +740,25 @@
         "rating": "neutral",
         "rating_cn": "中性",
         "raw": 21.15,
-        "raw_label": "VIX 17.32 / 50日 21.15"
+        "raw_label": "VIX 17.00 / 50日 21.15"
       },
       {
         "id": "junk_bond_demand",
         "name": "垃圾债需求",
-        "score": 13.4,
+        "score": 1.0,
         "rating": "extreme fear",
         "rating_cn": "极度恐惧",
-        "raw": 1.28,
-        "raw_label": "原始值 1.28"
+        "raw": 1.36,
+        "raw_label": "原始值 1.36"
       },
       {
         "id": "safe_haven_demand",
         "name": "避险需求",
-        "score": 93.6,
+        "score": 82.8,
         "rating": "extreme greed",
         "rating_cn": "极度贪婪",
-        "raw": 5.97,
-        "raw_label": "原始值 5.97"
+        "raw": 2.21,
+        "raw_label": "原始值 2.21"
       }
     ]
   },
@@ -887,20 +887,14 @@
     ]
   },
   "vix_term": {
-    "date": "2026-12-18",
-    "vix": 17.39,
-    "vix3m": 20.29,
-    "ratio": 0.8571,
+    "date": "2026-12-21",
+    "vix": 17.0,
+    "vix3m": 19.89,
+    "ratio": 0.8547,
     "backwardation": false,
     "stale": false,
     "source": "CBOE",
     "history": [
-      {
-        "date": "2026-11-06",
-        "vix": 25.64,
-        "vix3m": 24.6,
-        "ratio": 1.0423
-      },
       {
         "date": "2026-11-09",
         "vix": 19.92,
@@ -1074,6 +1068,12 @@
         "vix": 17.39,
         "vix3m": 20.29,
         "ratio": 0.8571
+      },
+      {
+        "date": "2026-12-21",
+        "vix": 17.0,
+        "vix3m": 19.89,
+        "ratio": 0.8547
       }
     ]
   },
@@ -1704,12 +1704,12 @@
       }
     ]
   },
-  "line": "CNN 恐惧贪婪指数 46（中性） · CBOE 股票看跌/看涨期权比 0.52（小于 1，正常，5日 0.62） · VIX/VIX3M 期限结构 0.86（小于 1，正常） · 高收益债利差 3.71 · AAII 散户看多减看空 -1.4（多空差不大）",
+  "line": "CNN 恐惧贪婪指数 40（偏恐惧，逆向偏多） · CBOE 股票看跌/看涨期权比 0.52（小于 1，正常，5日 0.62） · VIX/VIX3M 期限结构 0.85（小于 1，正常） · 高收益债利差 3.71 · AAII 散户看多减看空 -1.4（多空差不大）",
   "detail": [
-    "恐惧与贪婪 46（中性，2026-12-21）。前收 38.6，一周 25.8，一月 18.6，一年 44.2。",
-    "分项：动量 14，新高/新低 42，涨跌宽度 42，看跌/看涨 83，VIX 相对 50 日 50，垃圾债需求 13，避险需求 94。",
+    "恐惧与贪婪 40（恐惧，2026-12-21）。前收 38.6，一周 25.8，一月 18.6，一年 44.2。",
+    "分项：动量 16，新高/新低 43，涨跌宽度 45，看跌/看涨 44，VIX 相对 50 日 50，垃圾债需求 1，避险需求 83。",
     "看跌/看涨（CBOE 2026-12-18）：股票 0.52，合计 0.74。5日均股票 0.62 / 合计 0.91，10日均股票 0.62 / 合计 0.91。",
-    "VIX 期限（CBOE 2026-12-18）：17.39 / 20.29 = 0.86，没有倒挂。",
+    "VIX 期限（CBOE 2026-12-21）：17.00 / 19.89 = 0.85，没有倒挂。",
     "高收益债利差 3.71（FRED BAMLH0A0HYM2，2026-12-17）。较 2026-11-17 +0.28。",
     "AAII（2026-09-10）：看多 38.0%，中性 22.7%，看空 39.3%，多空差 -1.4 个百分点。"
   ],

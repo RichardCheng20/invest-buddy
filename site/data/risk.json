@@ -1,6 +1,6 @@
 {
-  "bar_date": "2026-12-22",
-  "nlv": 67255.0,
+  "bar_date": "2026-12-23",
+  "nlv": 67375.11,
   "limits": {
     "gross": 1.0,
     "name": 0.1,
@@ -14,18 +14,18 @@
       "ticker": "AAPL",
       "suggest": {
         "k": 2.0,
-        "chandelier": 337.51,
-        "sma50_stop": 331.11,
-        "price": 337.51,
+        "chandelier": 338.14,
+        "sma50_stop": 331.77,
+        "price": 338.14,
         "basis": "吊灯移动止损",
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 337.51
+            "price": 338.14
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 331.11
+            "price": 331.77
           }
         ],
         "note": "取两条里更靠近现价、且仍低于现价的那条：吊灯移动止损。"
@@ -34,26 +34,26 @@
       "avg_cost": 180.0,
       "entry_date": "2026-01-02",
       "stop_placed": false,
-      "risk_usd": 3430.8,
-      "price": 341.54
+      "risk_usd": 3448.6,
+      "price": 342.43
     },
     {
       "key": "stk:MSFT",
       "ticker": "MSFT",
       "suggest": {
         "k": 2.0,
-        "chandelier": 464.76,
-        "sma50_stop": 468.6,
+        "chandelier": 465.99,
+        "sma50_stop": 468.25,
         "price": null,
         "basis": null,
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 464.76
+            "price": 465.99
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 468.6
+            "price": 468.25
           }
         ],
         "note": "两条参考都在现价上方，不能当作多头止损。"
@@ -62,26 +62,26 @@
       "avg_cost": 420.0,
       "entry_date": "2026-01-02",
       "stop_placed": false,
-      "risk_usd": 689.1,
-      "price": 458.91
+      "risk_usd": 702.1,
+      "price": 460.21
     },
     {
       "key": "stk:NVDA",
       "ticker": "NVDA",
       "suggest": {
         "k": 2.0,
-        "chandelier": 143.58,
-        "sma50_stop": 152.24,
+        "chandelier": 143.81,
+        "sma50_stop": 150.7,
         "price": null,
         "basis": null,
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 143.58
+            "price": 143.81
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 152.24
+            "price": 150.7
           }
         ],
         "note": "两条参考都在现价上方，不能当作多头止损。"
@@ -90,26 +90,26 @@
       "avg_cost": 120.0,
       "entry_date": "2026-01-02",
       "stop_placed": false,
-      "risk_usd": 279.44,
-      "price": 134.93
+      "risk_usd": 326.48,
+      "price": 140.81
     },
     {
       "key": "stk:AMZN",
       "ticker": "AMZN",
       "suggest": {
         "k": 2.0,
-        "chandelier": 248.59,
-        "sma50_stop": 241.25,
-        "price": 248.59,
+        "chandelier": 249.57,
+        "sma50_stop": 242.19,
+        "price": 249.57,
         "basis": "吊灯移动止损",
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 248.59
+            "price": 249.57
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 241.25
+            "price": 242.19
           }
         ],
         "note": "取两条里更靠近现价、且仍低于现价的那条：吊灯移动止损。"
@@ -118,26 +118,26 @@
       "avg_cost": 190.0,
       "entry_date": "2026-01-02",
       "stop_placed": false,
-      "risk_usd": 1173.96,
-      "price": 272.83
+      "risk_usd": 1178.88,
+      "price": 273.24
     },
     {
       "key": "stk:GOOGL",
       "ticker": "GOOGL",
       "suggest": {
         "k": 2.0,
-        "chandelier": 271.36,
-        "sma50_stop": 275.12,
-        "price": 275.12,
+        "chandelier": 272.27,
+        "sma50_stop": 274.77,
+        "price": 274.77,
         "basis": "50日均线减 2 倍波动",
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 271.36
+            "price": 272.27
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 275.12
+            "price": 274.77
           }
         ],
         "note": "取两条里更靠近现价、且仍低于现价的那条：50日均线减 2 倍波动。"
@@ -146,26 +146,26 @@
       "avg_cost": 160.0,
       "entry_date": "2026-01-02",
       "stop_placed": false,
-      "risk_usd": 1159.36,
-      "price": 289.92
+      "risk_usd": 1155.36,
+      "price": 289.42
     },
     {
       "key": "stk:JPM",
       "ticker": "JPM",
       "suggest": {
         "k": 2.0,
-        "chandelier": 308.87,
-        "sma50_stop": 311.67,
+        "chandelier": 309.46,
+        "sma50_stop": 311.82,
         "price": null,
         "basis": null,
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 308.87
+            "price": 309.46
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 311.67
+            "price": 311.82
           }
         ],
         "note": "两条参考都在现价上方，不能当作多头止损。"
@@ -174,26 +174,26 @@
       "avg_cost": 200.0,
       "entry_date": "2026-01-02",
       "stop_placed": false,
-      "risk_usd": 1837.5,
-      "price": 307.5
+      "risk_usd": 1859.85,
+      "price": 308.99
     },
     {
       "key": "stk:UNH",
       "ticker": "UNH",
       "suggest": {
         "k": 2.0,
-        "chandelier": 335.96,
-        "sma50_stop": 354.1,
-        "price": 335.96,
+        "chandelier": 336.75,
+        "sma50_stop": 354.28,
+        "price": 336.75,
         "basis": "吊灯移动止损",
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 335.96
+            "price": 336.75
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 354.1
+            "price": 354.28
           }
         ],
         "note": "取两条里更靠近现价、且仍低于现价的那条：吊灯移动止损。"
@@ -203,61 +203,61 @@
       "entry_date": "2026-01-02",
       "stop_placed": false,
       "risk_usd": 0.0,
-      "price": 344.11
+      "price": 346.31
     },
     {
       "key": "stk:XOM",
       "ticker": "XOM",
       "suggest": {
         "k": 2.0,
-        "chandelier": 155.0,
-        "sma50_stop": 158.96,
-        "price": 155.0,
-        "basis": "吊灯移动止损",
+        "chandelier": 155.19,
+        "sma50_stop": 158.87,
+        "price": 158.87,
+        "basis": "50日均线减 2 倍波动",
         "parts": [
           {
             "name": "吊灯移动止损",
-            "price": 155.0
+            "price": 155.19
           },
           {
             "name": "50日均线减 2 倍波动",
-            "price": 158.96
+            "price": 158.87
           }
         ],
-        "note": "取两条里更靠近现价、且仍低于现价的那条：吊灯移动止损。"
+        "note": "取两条里更靠近现价、且仍低于现价的那条：50日均线减 2 倍波动。"
       },
       "stop": 100.0,
       "avg_cost": 110.0,
       "entry_date": "2026-01-02",
       "stop_placed": false,
-      "risk_usd": 1173.4,
-      "price": 158.67
+      "risk_usd": 1183.6,
+      "price": 159.18
     }
   ],
   "stops_filled": 8,
   "stops_missing": 0,
-  "open_risk_usd": 9743.56,
-  "open_risk_partial_usd": 9743.56,
-  "open_risk_cap_usd": 2690.2,
+  "open_risk_usd": 9854.87,
+  "open_risk_partial_usd": 9854.87,
+  "open_risk_cap_usd": 2695.0,
   "delta_notes": [],
   "options": [],
   "plans": {
     "full": {
       "before": {
         "cash": 40000.0,
-        "gross": 0.405249,
+        "gross": 0.406309,
         "worst_name": {
           "ticker": "AAPL",
-          "exposure": 6830.8,
-          "weight": 0.101566
+          "exposure": 6848.6,
+          "weight": 0.101649
         },
         "worst_theme": {
           "id": "tech",
           "name": "大型科技 / 平台",
-          "exposure": 18092.66,
-          "weight": 0.269016
+          "exposure": 18171.42,
+          "weight": 0.269705
         },
-        "gross_market_value": 0.405249
+        "gross_market_value": 0.406309
       },
       "steps": [
         {
@@ -268,22 +268,22 @@
           "title": "卖出 MSFT 10 股",
           "why": "规则卖出：收盘跌破吊灯移动止损，可以整仓退出。财报 2027-01-27",
           "shares": 10,
-          "proceeds": 4589.1,
+          "proceeds": 4602.1,
           "shares_after": 0.0,
           "fraction_left": null,
           "after": {
-            "cash": 44589.1,
-            "gross": 0.337014,
+            "cash": 44602.1,
+            "gross": 0.338003,
             "worst_name": {
               "ticker": "AAPL",
-              "exposure": 6830.8,
-              "weight": 0.101566
+              "exposure": 6848.6,
+              "weight": 0.101649
             },
             "worst_theme": {
               "id": "tech",
               "name": "大型科技 / 平台",
-              "exposure": 13503.56,
-              "weight": 0.200782
+              "exposure": 13569.32,
+              "weight": 0.2014
             }
           }
         }
@@ -292,7 +292,7 @@
         "done": 0,
         "total": 1,
         "done_proceeds": 0.0,
-        "remaining_proceeds": 4589.1
+        "remaining_proceeds": 4602.1
       },
       "final": {
         "rows": [
@@ -300,83 +300,83 @@
             "ticker": "AAPL",
             "kept": "20 股",
             "shares": 20.0,
-            "weight": 0.101566,
-            "stock_weight": 0.101566,
-            "exposure": 6830.8
+            "weight": 0.101649,
+            "stock_weight": 0.101649,
+            "exposure": 6848.6
           },
           {
             "ticker": "JPM",
             "kept": "15 股",
             "shares": 15.0,
-            "weight": 0.068582,
-            "stock_weight": 0.068582,
-            "exposure": 4612.5
+            "weight": 0.068792,
+            "stock_weight": 0.068792,
+            "exposure": 4634.85
           },
           {
             "ticker": "AMZN",
             "kept": "12 股",
             "shares": 12.0,
-            "weight": 0.04868,
-            "stock_weight": 0.04868,
-            "exposure": 3273.96
+            "weight": 0.048666,
+            "stock_weight": 0.048666,
+            "exposure": 3278.88
           },
           {
             "ticker": "XOM",
             "kept": "20 股",
             "shares": 20.0,
-            "weight": 0.047185,
-            "stock_weight": 0.047185,
-            "exposure": 3173.4
+            "weight": 0.047252,
+            "stock_weight": 0.047252,
+            "exposure": 3183.6
           },
           {
             "ticker": "GOOGL",
             "kept": "8 股",
             "shares": 8.0,
-            "weight": 0.034486,
-            "stock_weight": 0.034486,
-            "exposure": 2319.36
+            "weight": 0.034365,
+            "stock_weight": 0.034365,
+            "exposure": 2315.36
           },
           {
             "ticker": "UNH",
             "kept": "4 股",
             "shares": 4.0,
-            "weight": 0.020466,
-            "stock_weight": 0.020466,
-            "exposure": 1376.44
+            "weight": 0.02056,
+            "stock_weight": 0.02056,
+            "exposure": 1385.24
           },
           {
             "ticker": "NVDA",
             "kept": "8 股",
             "shares": 8.0,
-            "weight": 0.01605,
-            "stock_weight": 0.01605,
-            "exposure": 1079.44
+            "weight": 0.01672,
+            "stock_weight": 0.01672,
+            "exposure": 1126.48
           }
         ],
         "exited": [
           "MSFT"
         ],
-        "cash": 44589.1,
-        "gross": 0.337014
+        "cash": 44602.1,
+        "gross": 0.338003
       },
       "alternatives": []
     },
     "staged": {
       "before": {
         "cash": 40000.0,
-        "gross": 0.405249,
+        "gross": 0.406309,
         "worst_name": {
           "ticker": "AAPL",
-          "exposure": 6830.8,
-          "weight": 0.101566
+          "exposure": 6848.6,
+          "weight": 0.101649
         },
         "worst_theme": {
           "id": "tech",
           "name": "大型科技 / 平台",
-          "exposure": 18092.66,
-          "weight": 0.269016
+          "exposure": 18171.42,
+          "weight": 0.269705
         },
-        "gross_market_value": 0.405249
+        "gross_market_value": 0.406309
       },
       "steps": [
         {
@@ -387,22 +387,22 @@
           "title": "卖出 MSFT 10 股",
           "why": "规则卖出：收盘跌破吊灯移动止损，可以整仓退出。财报 2027-01-27",
           "shares": 10,
-          "proceeds": 4589.1,
+          "proceeds": 4602.1,
           "shares_after": 0.0,
           "fraction_left": null,
           "after": {
-            "cash": 44589.1,
-            "gross": 0.337014,
+            "cash": 44602.1,
+            "gross": 0.338003,
             "worst_name": {
               "ticker": "AAPL",
-              "exposure": 6830.8,
-              "weight": 0.101566
+              "exposure": 6848.6,
+              "weight": 0.101649
             },
             "worst_theme": {
               "id": "tech",
               "name": "大型科技 / 平台",
-              "exposure": 13503.56,
-              "weight": 0.200782
+              "exposure": 13569.32,
+              "weight": 0.2014
             }
           }
         }
@@ -411,7 +411,7 @@
         "done": 0,
         "total": 1,
         "done_proceeds": 0.0,
-        "remaining_proceeds": 4589.1
+        "remaining_proceeds": 4602.1
       },
       "phases": [
         {
@@ -432,64 +432,64 @@
             "ticker": "AAPL",
             "kept": "20 股",
             "shares": 20.0,
-            "weight": 0.101566,
-            "stock_weight": 0.101566,
-            "exposure": 6830.8
+            "weight": 0.101649,
+            "stock_weight": 0.101649,
+            "exposure": 6848.6
           },
           {
             "ticker": "JPM",
             "kept": "15 股",
             "shares": 15.0,
-            "weight": 0.068582,
-            "stock_weight": 0.068582,
-            "exposure": 4612.5
+            "weight": 0.068792,
+            "stock_weight": 0.068792,
+            "exposure": 4634.85
           },
           {
             "ticker": "AMZN",
             "kept": "12 股",
             "shares": 12.0,
-            "weight": 0.04868,
-            "stock_weight": 0.04868,
-            "exposure": 3273.96
+            "weight": 0.048666,
+            "stock_weight": 0.048666,
+            "exposure": 3278.88
           },
           {
             "ticker": "XOM",
             "kept": "20 股",
             "shares": 20.0,
-            "weight": 0.047185,
-            "stock_weight": 0.047185,
-            "exposure": 3173.4
+            "weight": 0.047252,
+            "stock_weight": 0.047252,
+            "exposure": 3183.6
           },
           {
             "ticker": "GOOGL",
             "kept": "8 股",
             "shares": 8.0,
-            "weight": 0.034486,
-            "stock_weight": 0.034486,
-            "exposure": 2319.36
+            "weight": 0.034365,
+            "stock_weight": 0.034365,
+            "exposure": 2315.36
           },
           {
             "ticker": "UNH",
             "kept": "4 股",
             "shares": 4.0,
-            "weight": 0.020466,
-            "stock_weight": 0.020466,
-            "exposure": 1376.44
+            "weight": 0.02056,
+            "stock_weight": 0.02056,
+            "exposure": 1385.24
           },
           {
             "ticker": "NVDA",
             "kept": "8 股",
             "shares": 8.0,
-            "weight": 0.01605,
-            "stock_weight": 0.01605,
-            "exposure": 1079.44
+            "weight": 0.01672,
+            "stock_weight": 0.01672,
+            "exposure": 1126.48
           }
         ],
         "exited": [
           "MSFT"
         ],
-        "cash": 44589.1,
-        "gross": 0.337014
+        "cash": 44602.1,
+        "gross": 0.338003
       },
       "alternatives": []
     }

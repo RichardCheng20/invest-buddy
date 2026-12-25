@@ -1,25 +1,25 @@
 {
-  "score": 2,
-  "score_raw_before_lock": 2,
-  "regime": "YELLOW",
+  "score": 4,
+  "score_raw_before_lock": 4,
+  "regime": "GREEN",
   "distribution_count": 6,
   "distribution_penalty": true,
-  "vix": 15.68,
-  "vix3m": 19.16,
-  "vix_ratio": 0.818372,
+  "vix": 14.82,
+  "vix3m": 18.709999,
+  "vix_ratio": 0.79209,
   "vix_lock": false,
-  "breadth_above_50": 0.45,
+  "breadth_above_50": 0.6,
   "breadth_above_200": 0.75,
   "breadth_n": 20,
-  "risk_mult": 0.5,
+  "risk_mult": 1.0,
   "exposure_cap": 0.6,
-  "yesterday_regime": "RED",
+  "yesterday_regime": "YELLOW",
   "alerts": [
     {
       "id": "R1",
       "level": "primary",
       "title": "市场环境切换",
-      "detail": "RED → YELLOW（环境分 2）"
+      "detail": "YELLOW → GREEN（环境分 4）"
     },
     {
       "id": "R2",
@@ -40,10 +40,10 @@
   "breadth_approximate": true,
   "breadth_note": "宽度用观察列表（含持仓）计算，不是标普 500 全成分。只作近似。",
   "parts": {
-    "spy_above_50": false,
+    "spy_above_50": true,
     "spy_above_200_stack": true,
     "qqq_above_50": true,
-    "breadth": false,
+    "breadth": true,
     "vix_contango": true
   },
   "macro": {

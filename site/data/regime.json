@@ -1,25 +1,25 @@
 {
-  "score": 4,
-  "score_raw_before_lock": 4,
-  "regime": "GREEN",
+  "score": 3,
+  "score_raw_before_lock": 3,
+  "regime": "YELLOW",
   "distribution_count": 6,
   "distribution_penalty": true,
-  "vix": 14.82,
-  "vix3m": 18.709999,
-  "vix_ratio": 0.79209,
+  "vix": 15.43,
+  "vix3m": 18.25,
+  "vix_ratio": 0.845479,
   "vix_lock": false,
-  "breadth_above_50": 0.6,
+  "breadth_above_50": 0.5,
   "breadth_above_200": 0.75,
   "breadth_n": 20,
-  "risk_mult": 1.0,
+  "risk_mult": 0.5,
   "exposure_cap": 0.6,
-  "yesterday_regime": "YELLOW",
+  "yesterday_regime": "GREEN",
   "alerts": [
     {
       "id": "R1",
       "level": "primary",
       "title": "市场环境切换",
-      "detail": "YELLOW → GREEN（环境分 4）"
+      "detail": "GREEN → YELLOW（环境分 3）"
     },
     {
       "id": "R2",
@@ -43,7 +43,7 @@
     "spy_above_50": true,
     "spy_above_200_stack": true,
     "qqq_above_50": true,
-    "breadth": true,
+    "breadth": false,
     "vix_contango": true
   },
   "macro": {

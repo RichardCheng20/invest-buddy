@@ -2,30 +2,24 @@
   "score": 3,
   "score_raw_before_lock": 3,
   "regime": "YELLOW",
-  "distribution_count": 6,
+  "distribution_count": 5,
   "distribution_penalty": true,
-  "vix": 15.43,
-  "vix3m": 18.25,
-  "vix_ratio": 0.845479,
+  "vix": 15.55,
+  "vix3m": 18.450001,
+  "vix_ratio": 0.842818,
   "vix_lock": false,
   "breadth_above_50": 0.5,
   "breadth_above_200": 0.75,
   "breadth_n": 20,
   "risk_mult": 0.5,
   "exposure_cap": 0.6,
-  "yesterday_regime": "GREEN",
+  "yesterday_regime": "YELLOW",
   "alerts": [
-    {
-      "id": "R1",
-      "level": "primary",
-      "title": "市场环境切换",
-      "detail": "GREEN → YELLOW（环境分 3）"
-    },
     {
       "id": "R2",
       "level": "primary",
       "title": "派发日达到 5 个",
-      "detail": "SPY 或 QQQ 在最近 25 个交易日有 6 个派发日"
+      "detail": "SPY 或 QQQ 在最近 25 个交易日有 5 个派发日"
     },
     {
       "id": "IDX",

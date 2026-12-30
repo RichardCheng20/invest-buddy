@@ -8,12 +8,12 @@
     {
       "id": "name",
       "title": "AAPL 超过单票上限",
-      "detail": "市值 $6,875，占净值 10%。削到 10% 大约要减 $117（约 0.3 股）。"
+      "detail": "市值 $6,868，占净值 10%。削到 10% 大约要减 $116（约 0.3 股）。"
     },
     {
       "id": "theme",
       "title": "大型科技 / 平台 超过主题上限",
-      "detail": "市值 $18,257，占净值 27%。主题上限对应 $16,894。"
+      "detail": "市值 $18,180，占净值 27%。主题上限对应 $16,880。"
     },
     {
       "id": "trim",
@@ -22,8 +22,23 @@
     },
     {
       "id": "sell",
+      "title": "NVDA 卖出",
+      "detail": "NVDA：收盘 140.11 跌破21 日均线 141.20"
+    },
+    {
+      "id": "sell",
+      "title": "JPM 卖出",
+      "detail": "JPM：收盘 311.19 跌破吊灯移动止损 311.22"
+    },
+    {
+      "id": "sell",
       "title": "UNH 卖出",
       "detail": "UNH：最低价碰到止损 460.00；连续 3 根跳空高开"
+    },
+    {
+      "id": "trim",
+      "title": "XOM 减仓",
+      "detail": "XOM：连续 3 根跳空高开"
     },
     {
       "id": "null",
@@ -69,6 +84,78 @@
       ]
     },
     {
+      "ticker": "NVDA",
+      "action": "sell",
+      "action_label": "卖出",
+      "block": "",
+      "line": "NVDA：收盘 140.11 跌破21 日均线 141.20",
+      "code": "X3",
+      "name": "跌破吊灯移动止损",
+      "c_tag": "X3",
+      "checks": [
+        {
+          "label": "跌破吊灯移动止损",
+          "pass": true,
+          "text": "收盘 140.11 跌破21 日均线 141.20"
+        },
+        {
+          "label": "突破失败",
+          "pass": null,
+          "text": "在交易日志里写下这次突破的枢轴价和突破当天的最低价。不写就无法判断突破有没有失败"
+        }
+      ],
+      "confirmation": [],
+      "plan": {
+        "text": "卖出剩余仓位。",
+        "entry": null,
+        "stop": 100,
+        "shares": 0,
+        "shares_model": 0,
+        "risk_usd": 0,
+        "risk_model": 0
+      },
+      "invalidate": "收盘重新站上吊灯移动止损 134.29 后，这条就不再成立。",
+      "pending": [
+        "X2"
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "action": "sell",
+      "action_label": "卖出",
+      "block": "",
+      "line": "JPM：收盘 311.19 跌破吊灯移动止损 311.22",
+      "code": "X3",
+      "name": "跌破吊灯移动止损",
+      "c_tag": "X3",
+      "checks": [
+        {
+          "label": "跌破吊灯移动止损",
+          "pass": true,
+          "text": "收盘 311.19 跌破吊灯移动止损 311.22"
+        },
+        {
+          "label": "突破失败",
+          "pass": null,
+          "text": "在交易日志里写下这次突破的枢轴价和突破当天的最低价。不写就无法判断突破有没有失败"
+        }
+      ],
+      "confirmation": [],
+      "plan": {
+        "text": "卖出剩余仓位。",
+        "entry": null,
+        "stop": 185,
+        "shares": 0,
+        "shares_model": 0,
+        "risk_usd": 0,
+        "risk_model": 0
+      },
+      "invalidate": "收盘重新站上吊灯移动止损 311.22 后，这条就不再成立。",
+      "pending": [
+        "X2"
+      ]
+    },
+    {
       "ticker": "UNH",
       "action": "sell",
       "action_label": "卖出",
@@ -99,6 +186,42 @@
         "text": "卖出剩余仓位。",
         "entry": null,
         "stop": 460,
+        "shares": 0,
+        "shares_model": 0,
+        "risk_usd": 0,
+        "risk_model": 0
+      },
+      "invalidate": "高潮条件消失后，止盈可以停在已经减掉的部分。",
+      "pending": [
+        "X2"
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "action": "trim",
+      "action_label": "减仓",
+      "block": "",
+      "line": "XOM：连续 3 根跳空高开",
+      "code": "X6",
+      "name": "高潮止盈",
+      "c_tag": "X6",
+      "checks": [
+        {
+          "label": "高潮止盈",
+          "pass": true,
+          "text": "连续 3 根跳空高开"
+        },
+        {
+          "label": "突破失败",
+          "pass": null,
+          "text": "在交易日志里写下这次突破的枢轴价和突破当天的最低价。不写就无法判断突破有没有失败"
+        }
+      ],
+      "confirmation": [],
+      "plan": {
+        "text": "减一部分，不是一次性清仓。",
+        "entry": null,
+        "stop": 100,
         "shares": 0,
         "shares_model": 0,
         "risk_usd": 0,
@@ -185,5 +308,5 @@
     }
   ],
   "formula": "股数 = floor(净值 × 单笔风险% × 环境系数 × 确认系数 × 首笔比例 / (入场价 − 止损价))",
-  "as_of": "2026-12-29 11:53"
+  "as_of": "2026-12-30 10:03"
 }

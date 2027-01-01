@@ -2,11 +2,11 @@
   "as_of_config": "2026-01-02",
   "cash": 40000.0,
   "nlv_config": 100000,
-  "nlv_estimated": 67290.64,
-  "nlv_basis": 67290.64,
-  "long_mv": 27290.64,
+  "nlv_estimated": 67143.09,
+  "nlv_basis": 67143.09,
+  "long_mv": 27143.09,
   "short_mv": 0,
-  "gross": 0.405564,
+  "gross": 0.404257,
   "using_margin": false,
   "price_incomplete": false,
   "positions": [
@@ -19,12 +19,12 @@
       "horizon": "position",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 339.98,
+      "price": 337.33,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 6799.6,
-      "pnl": 3199.6,
-      "weight": 0.101048,
+      "market_value": 6746.6,
+      "pnl": 3146.6,
+      "weight": 0.100481,
       "exits": [],
       "exit_notes": [
         "BE：浮盈已到 1R，把止损从 170.00 抬到成本 180.00。"
@@ -38,7 +38,7 @@
         "action": "hold",
         "action_label": "持有",
         "block": "",
-        "line": "AAPL：没有新的离场条件。收盘 339.98，吊灯移动止损 339.46",
+        "line": "AAPL：没有新的离场条件。收盘 337.33，吊灯移动止损 334.93",
         "code": null,
         "name": "",
         "c_tag": null,
@@ -51,7 +51,7 @@
         ],
         "confirmation": [],
         "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 339.46 会变成卖出。",
+        "invalidate": "收盘跌破吊灯移动止损 334.93 会变成卖出。",
         "pending": [
           {
             "label": "突破失败",
@@ -70,12 +70,12 @@
       "horizon": "position",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 462.17,
+      "price": 457.31,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 4621.7,
-      "pnl": 421.7,
-      "weight": 0.068683,
+      "market_value": 4573.1,
+      "pnl": 373.1,
+      "weight": 0.06811,
       "exits": [],
       "exit_notes": [
         "BE：浮盈已到 1R，把止损从 390.00 抬到成本 420.00。"
@@ -89,7 +89,7 @@
         "action": "hold",
         "action_label": "持有",
         "block": "",
-        "line": "MSFT：没有新的离场条件。收盘 462.17，吊灯移动止损 456.53",
+        "line": "MSFT：没有新的离场条件。收盘 457.31，吊灯移动止损 445.91",
         "code": null,
         "name": "",
         "c_tag": null,
@@ -102,7 +102,7 @@
         ],
         "confirmation": [],
         "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 456.53 会变成卖出。",
+        "invalidate": "收盘跌破吊灯移动止损 445.91 会变成卖出。",
         "pending": [
           {
             "label": "突破失败",
@@ -121,12 +121,12 @@
       "horizon": "swing",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 136.67,
+      "price": 134.85,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 1093.36,
-      "pnl": 133.36,
-      "weight": 0.016248,
+      "market_value": 1078.8,
+      "pnl": 118.8,
+      "weight": 0.016067,
       "exits": [
         "X3"
       ],
@@ -140,7 +140,7 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "NVDA：收盘 136.67 跌破21 日均线 140.79",
+        "line": "NVDA：收盘 134.85 跌破21 日均线 140.25",
         "code": "X3",
         "name": "跌破吊灯移动止损",
         "c_tag": "X3",
@@ -148,7 +148,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 136.67 跌破21 日均线 140.79"
+            "text": "收盘 134.85 跌破21 日均线 140.25"
           },
           {
             "label": "突破失败",
@@ -166,7 +166,7 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 134.73 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 135.49 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
@@ -181,12 +181,12 @@
       "horizon": "position",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 271.84,
+      "price": 270.02,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 3262.08,
-      "pnl": 982.08,
-      "weight": 0.048477,
+      "market_value": 3240.24,
+      "pnl": 960.24,
+      "weight": 0.048259,
       "exits": [],
       "exit_notes": [
         "BE：浮盈已到 1R，把止损从 175.00 抬到成本 190.00。"
@@ -200,7 +200,7 @@
         "action": "hold",
         "action_label": "持有",
         "block": "",
-        "line": "AMZN：没有新的离场条件。收盘 271.84，吊灯移动止损 254.14",
+        "line": "AMZN：没有新的离场条件。收盘 270.02，吊灯移动止损 254.51",
         "code": null,
         "name": "",
         "c_tag": null,
@@ -213,7 +213,7 @@
         ],
         "confirmation": [],
         "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 254.14 会变成卖出。",
+        "invalidate": "收盘跌破吊灯移动止损 254.51 会变成卖出。",
         "pending": [
           {
             "label": "突破失败",
@@ -232,12 +232,12 @@
       "horizon": "position",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 282.05,
+      "price": 281.25,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 2256.4,
-      "pnl": 976.4,
-      "weight": 0.033532,
+      "market_value": 2250.0,
+      "pnl": 970.0,
+      "weight": 0.033511,
       "exits": [],
       "exit_notes": [
         "BE：浮盈已到 1R，把止损从 145.00 抬到成本 160.00。"
@@ -251,7 +251,7 @@
         "action": "hold",
         "action_label": "持有",
         "block": "",
-        "line": "GOOGL：没有新的离场条件。收盘 282.05，吊灯移动止损 274.48",
+        "line": "GOOGL：没有新的离场条件。收盘 281.25，吊灯移动止损 275.14",
         "code": null,
         "name": "",
         "c_tag": null,
@@ -264,7 +264,7 @@
         ],
         "confirmation": [],
         "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 274.48 会变成卖出。",
+        "invalidate": "收盘跌破吊灯移动止损 275.14 会变成卖出。",
         "pending": [
           {
             "label": "突破失败",
@@ -283,12 +283,12 @@
       "horizon": "position",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 308.22,
+      "price": 305.29,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 4623.3,
-      "pnl": 1623.3,
-      "weight": 0.068706,
+      "market_value": 4579.35,
+      "pnl": 1579.35,
+      "weight": 0.068203,
       "exits": [
         "X3"
       ],
@@ -304,7 +304,7 @@
         "action": "sell",
         "action_label": "卖出",
         "block": "",
-        "line": "JPM：收盘 308.22 跌破吊灯移动止损 311.54",
+        "line": "JPM：收盘 305.29 跌破吊灯移动止损 311.77",
         "code": "X3",
         "name": "跌破吊灯移动止损",
         "c_tag": "X3",
@@ -312,7 +312,7 @@
           {
             "label": "跌破吊灯移动止损",
             "pass": true,
-            "text": "收盘 308.22 跌破吊灯移动止损 311.54"
+            "text": "收盘 305.29 跌破吊灯移动止损 311.77"
           },
           {
             "label": "突破失败",
@@ -330,7 +330,7 @@
           "risk_usd": 0,
           "risk_model": 0
         },
-        "invalidate": "收盘重新站上吊灯移动止损 311.54 后，这条就不再成立。",
+        "invalidate": "收盘重新站上吊灯移动止损 311.77 后，这条就不再成立。",
         "pending": [
           "X2"
         ]
@@ -345,12 +345,12 @@
       "horizon": "position",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 349.5,
+      "price": 350.1,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 1398.0,
-      "pnl": -602.0,
-      "weight": 0.020776,
+      "market_value": 1400.4,
+      "pnl": -599.6,
+      "weight": 0.020857,
       "exits": [
         "X1"
       ],
@@ -405,13 +405,15 @@
       "horizon": "position",
       "entry_date": "2026-01-02",
       "note": "EXAMPLE",
-      "price": 161.81,
+      "price": 163.73,
       "mark_source": "收盘价",
       "mark_stale": false,
-      "market_value": 3236.2,
-      "pnl": 1036.2,
-      "weight": 0.048093,
-      "exits": [],
+      "market_value": 3274.6,
+      "pnl": 1074.6,
+      "weight": 0.04877,
+      "exits": [
+        "X4"
+      ],
       "exit_notes": [
         "BE：浮盈已到 1R，把止损从 100.00 抬到成本 110.00。"
       ],
@@ -421,14 +423,19 @@
       "add": null,
       "call": {
         "ticker": "XOM",
-        "action": "hold",
-        "action_label": "持有",
+        "action": "trim",
+        "action_label": "减仓",
         "block": "",
-        "line": "XOM：没有新的离场条件。收盘 161.81，吊灯移动止损 156.23",
-        "code": null,
-        "name": "",
-        "c_tag": null,
+        "line": "XOM：放量跌破 50 日均线或财报锚定均价，规则是减半",
+        "code": "X4",
+        "name": "跌破均线减仓",
+        "c_tag": "X4",
         "checks": [
+          {
+            "label": "跌破均线减仓",
+            "pass": true,
+            "text": "收盘 163.73 相对 50 日均线 164.45，量比 1.53"
+          },
           {
             "label": "突破失败",
             "pass": null,
@@ -436,14 +443,18 @@
           }
         ],
         "confirmation": [],
-        "plan": null,
-        "invalidate": "收盘跌破吊灯移动止损 156.23 会变成卖出。",
+        "plan": {
+          "text": "减一部分，不是一次性清仓。",
+          "entry": null,
+          "stop": 100,
+          "shares": 0,
+          "shares_model": 0,
+          "risk_usd": 0,
+          "risk_model": 0
+        },
+        "invalidate": "收盘回到 50 日均线 164.45 之上且不再放量，减半条件取消。",
         "pending": [
-          {
-            "label": "突破失败",
-            "pass": null,
-            "text": "在交易日志里写下这次突破的枢轴价和突破当天的最低价。不写就无法判断突破有没有失败"
-          }
+          "X2"
         ]
       }
     }
@@ -451,52 +462,52 @@
   "names": [
     {
       "ticker": "AAPL",
-      "market_value": 6799.6,
-      "weight": 0.101048,
+      "market_value": 6746.6,
+      "weight": 0.100481,
       "breach": true,
-      "reduce_to_mv": 6729.064,
-      "reduce_shares": 0.207471
+      "reduce_to_mv": 6714.309,
+      "reduce_shares": 0.095725
     },
     {
       "ticker": "JPM",
-      "market_value": 4623.3,
-      "weight": 0.068706,
+      "market_value": 4579.35,
+      "weight": 0.068203,
       "breach": false
     },
     {
       "ticker": "MSFT",
-      "market_value": 4621.7,
-      "weight": 0.068683,
-      "breach": false
-    },
-    {
-      "ticker": "AMZN",
-      "market_value": 3262.08,
-      "weight": 0.048477,
+      "market_value": 4573.1,
+      "weight": 0.06811,
       "breach": false
     },
     {
       "ticker": "XOM",
-      "market_value": 3236.2,
-      "weight": 0.048093,
+      "market_value": 3274.6,
+      "weight": 0.04877,
+      "breach": false
+    },
+    {
+      "ticker": "AMZN",
+      "market_value": 3240.24,
+      "weight": 0.048259,
       "breach": false
     },
     {
       "ticker": "GOOGL",
-      "market_value": 2256.4,
-      "weight": 0.033532,
+      "market_value": 2250.0,
+      "weight": 0.033511,
       "breach": false
     },
     {
       "ticker": "UNH",
-      "market_value": 1398.0,
-      "weight": 0.020776,
+      "market_value": 1400.4,
+      "weight": 0.020857,
       "breach": false
     },
     {
       "ticker": "NVDA",
-      "market_value": 1093.36,
-      "weight": 0.016248,
+      "market_value": 1078.8,
+      "weight": 0.016067,
       "breach": false
     }
   ],
@@ -504,29 +515,29 @@
     {
       "id": "tech",
       "name": "大型科技 / 平台",
-      "market_value": 18033.14,
-      "weight": 0.267989,
+      "market_value": 17888.74,
+      "weight": 0.266427,
       "breach": true
     },
     {
       "id": "fin",
       "name": "金融",
-      "market_value": 4623.3,
-      "weight": 0.068706,
+      "market_value": 4579.35,
+      "weight": 0.068203,
       "breach": false
     },
     {
       "id": "energy",
       "name": "能源",
-      "market_value": 3236.2,
-      "weight": 0.048093,
+      "market_value": 3274.6,
+      "weight": 0.04877,
       "breach": false
     },
     {
       "id": "health",
       "name": "医疗",
-      "market_value": 1398.0,
-      "weight": 0.020776,
+      "market_value": 1400.4,
+      "weight": 0.020857,
       "breach": false
     }
   ],
@@ -541,8 +552,8 @@
     }
   ],
   "stops_missing": false,
-  "open_risk": 9757.64,
-  "open_risk_pct": 0.145007,
+  "open_risk": 9607.69,
+  "open_risk_pct": 0.143093,
   "snapshot": {
     "as_of": "2026-01-02T16:00-05:00",
     "nlv": 100000,
@@ -555,7 +566,7 @@
   },
   "need_proceeds": 0.0,
   "hwm": 100000.0,
-  "drawdown": -0.327094,
+  "drawdown": -0.328569,
   "drawdown_levels": [
     {
       "label": "-3%",
@@ -563,7 +574,7 @@
       "nlv": 97000.0,
       "action": "暂停新的短线，复盘最近的交易",
       "breached": true,
-      "distance": -29709.36
+      "distance": -29856.91
     },
     {
       "label": "-5%",
@@ -571,7 +582,7 @@
       "nlv": 95000.0,
       "action": "总敞口降到 60% 或以下",
       "breached": true,
-      "distance": -27709.36
+      "distance": -27856.91
     },
     {
       "label": "-7.5%",
@@ -579,7 +590,7 @@
       "nlv": 92500.0,
       "action": "总敞口降到 35% 或以下，只留核心指数和黄金",
       "breached": true,
-      "distance": -25209.36
+      "distance": -25356.91
     },
     {
       "label": "-10%",
@@ -587,7 +598,7 @@
       "nlv": 90000.0,
       "action": "权益清掉，换成现金或短债；冷静 10 个交易日",
       "breached": true,
-      "distance": -22709.36
+      "distance": -22856.91
     }
   ]
 }
